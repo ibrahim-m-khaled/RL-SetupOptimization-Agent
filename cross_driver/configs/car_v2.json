@@ -1,0 +1,31 @@
+{
+  "preset": "ac_sf70h_v2",
+  "base_preset": "ac_sf70h",
+  "description": "The AC SF70H of rlsetup.ac (replica v2: 7800 N m brakes, ctrl_turbo0 turbo, order-3 aero, live knobs) as a style-rl car preset. Every number here belongs to the CAR; the driver config holds only the driver.",
+  "envelope": "data/envelopes/ac_sf70h_v2_default.json",
+  "env": {
+    "steer_lock_rad": 0.3141592653589793,
+    "wheel_half_base_m": 1.79,
+    "wheel_half_track_m": 0.80,
+    "wheelbase_m": 3.58,
+    "margin_m": 2.0,
+    "tc_start": 0.07,
+    "tc_span": 0.04,
+    "demo_throttle_gamma": 5.75,
+    "demo_throttle_boost": 2.5,
+    "demo_brake_cap": 0.75,
+    "brake_grip": [0.64, 0.007]
+  },
+  "provenance": {
+    "steer_lock_rad": "rlsetup.ac CarSpec steer_max_rad 0.31416 (18 deg at the wheels); the same as style-rl's ac_sf70h",
+    "wheel_half_base_m / wheel_half_track_m / wheelbase_m": "replica geometry (wheelbase 3.58 m, tracks 1.66 / 1.55 m), identical in v1 and v2; style-rl's ac_sf70h values",
+    "margin_m": "style-rl's ac_sf70h (the reference line is given by --ref-line anyway)",
+    "tc_start / tc_span": "the scripted driver's traction control; tyres identical in v1 and v2; style-rl's ac_sf70h values",
+    "demo_throttle_gamma": "replica turbo gamma 5.75 (pedal exponent of the boost target), the same law in v1 and v2",
+    "demo_throttle_boost": "v2 turbo ctrl_turbo0: full-pedal boost min(3.4, rpm LUT x gear LUT) = 2.1 to 3.0 over 7000-11500 rpm in gears 4-8 (2.47 at 10000 rpm); 2.5 used. v1 (accar 'ac' law): 3.4",
+    "demo_brake_cap": "v2 at 15 m/s: the best deceleration at pedal 0.75, full pedal only 0.03 g worse (tools/brake_grip.py); v1 (15600 N m) locked above about 0.3",
+    "brake_grip": "tools/brake_grip.py on v2 at the default setup: grip pedal 0.75 at 15 m/s, 0.90 at 35, 1.0 from 55 m/s; fit 0.64 + 0.007 v. v1: 0.26 + 0.0082 v",
+    "envelope": "style-rl scripts/measure_ocd_envelope.py on ocdlap:ac_sf70h_knobs?boost=steady, default setup (docs/FINDINGS.md 5)"
+  },
+  "fixed_per_search": "The driver's knowledge of the car (envelope, brake_grip, scripted-driver numbers) is measured once at the AC default setup and kept for every setup the agent tries, as a real driver's habits do not change with a setup."
+}

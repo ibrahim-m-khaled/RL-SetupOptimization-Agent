@@ -1,0 +1,21 @@
+{
+ "tag": "done",
+ "launched": [
+  "b1",
+  "b1_rep1",
+  "b1_rep2",
+  "b2",
+  "b2_rep1",
+  "confirm",
+  "confirm_rep1"
+ ],
+ "fetched": [
+  "b1",
+  "b1_rep1",
+  "b1_rep2",
+  "b2",
+  "b2_rep1",
+  "confirm",
+  "confirm_rep1"
+ ]
+}

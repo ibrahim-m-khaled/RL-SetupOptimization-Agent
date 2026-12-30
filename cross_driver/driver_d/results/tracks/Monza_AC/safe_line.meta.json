@@ -1,0 +1,14 @@
+{
+  "inputs": {
+    "schema": 1,
+    "track_sha256": "d3313c26f948be7e6913bef69b48bd4654972085915c268a501be489447ae236",
+    "resample_every": 3,
+    "helpers_version": "0.80",
+    "planning": {
+      "kappa_bound": 0.2,
+      "width_allowance_m": 4.5,
+      "spacing_m": 2.0
+    }
+  },
+  "line_sha256": "9205359a3bc4318e91dff3af377e09defca5947140411084e7eacc18efcbee68"
+}

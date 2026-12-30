@@ -1,0 +1,26 @@
+{
+ "variant": "critic_ppo",
+ "driver": "real_a_v2",
+ "base": "/Users/ibrahimkhaled/Documents/driver-conditioned-setup-rl/external/style-rl/agents/real_a_monza_v2/real_a_v2_275k.zip",
+ "driver_identity": {
+  "driver": "real_a_v2",
+  "driver_config_sha256": "68ee54e2dfc78aee85c9295b2f0dd82815f29897fb4eef1dd86a19bc36306e00",
+  "base_sha256": "ba9dea7894e127e3c4022cc235c88f7492204af19f1d6bb295ce86c16d2e30cf",
+  "car": "ac_sf70h_v2",
+  "car_config_sha256": "ac43a926fcaf6c1305000f9ab7b5017296915b8b9ef79d117e04255ae19b2c06"
+ },
+ "device": "cpu",
+ "critic": {
+  "trained_on": [
+   "attacker_v2",
+   "wide_v2"
+  ],
+  "data_hash": "06bfbd335ef3f5d3",
+  "n_setups": {
+   "attacker_v2": 1787,
+   "wide_v2": 1712
+  },
+  "inputs": "knobs only",
+  "fixed_during_search": true
+ }
+}

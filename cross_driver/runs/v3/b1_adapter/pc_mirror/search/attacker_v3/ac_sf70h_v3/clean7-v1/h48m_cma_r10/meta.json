@@ -1,0 +1,13 @@
+{
+ "variant": "cma",
+ "driver": "attacker_v3",
+ "base": "external\\style-rl\\agents\\monza_v3\\attacker\\weights\\attacker_v3_style_best_gated.zip",
+ "driver_identity": {
+  "driver": "attacker_v3",
+  "driver_config_sha256": "7ce4a4cbd34c68f507f771435d8495de8763d84e5d0edccd68322d7dc906e04c",
+  "base_sha256": "6003ba136fa49283480f764ec4b321f1420e18ccbf77a5e4beeea088c04a2993",
+  "car": "ac_sf70h_v3",
+  "car_config_sha256": "0d40335bab8c53e134ba8582166303f40982dc77bccc8867c2b0e969a353f652"
+ },
+ "device": "cpu"
+}

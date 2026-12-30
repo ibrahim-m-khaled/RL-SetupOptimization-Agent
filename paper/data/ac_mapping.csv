@@ -1,0 +1,7 @@
+field,default,scale_below_default,scale_above_default
+rod_rear_u,0.0,0.16,0.0
+wing_rear_deg,16.0,0.65,0.79
+toe_rear_u,6.0,1.0,0.0
+arb_rear_Npm,15000.0,0.58,0.41
+camber_front_u,0.0,0.51,1
+camber_rear_u,0.0,0.0,1

@@ -1,0 +1,2574 @@
+{
+ "mode": "SENSITIVITY (B1): Attacker s9-s11 left out, 12 sessions, 8 clusters; reported whatever it shows; the 15-session analysis is primary",
+ "git": {
+  "head": "bf1486c704aa52bad7ce23cf82ada6f87482956d",
+  "dirty_code": true
+ },
+ "sessions": [
+  "attacker_v3|s7",
+  "attacker_v3|s8",
+  "real_a_v3|s7",
+  "real_a_v3|s8",
+  "real_a_v3|s9",
+  "real_a_v3|s10",
+  "real_a_v3|s11",
+  "wide_v3|s7",
+  "wide_v3|s8",
+  "wide_v3|s9",
+  "wide_v3|s10",
+  "wide_v3|s11"
+ ],
+ "arms": {
+  "V0": "critic_ppo_history",
+  "V4": "critic_ppo_history_obj_rank",
+  "E": "critic_ppo_history_obj_rank_frozen",
+  "R": "critic_random_history_obj",
+  "TuRBO": "turbo_restart",
+  "CMA": "cma"
+ },
+ "problems": [],
+ "runs": {
+  "attacker_v3|s7|V0": {
+   "start_key": "791b37fb1844b344",
+   "start": 87.8242644765613,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 48,
+   "sha256": "e75dceb281f51fa9",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/attacker_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_r7",
+   "g16": 0.0,
+   "g48": 0.0
+  },
+  "attacker_v3|s7|V4": {
+   "start_key": "791b37fb1844b344",
+   "start": 87.8242644765613,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 48,
+   "sha256": "f745f3f978290401",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/attacker_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_obj_rank_r7",
+   "g16": 0.0,
+   "g48": 0.003381666180231946
+  },
+  "attacker_v3|s7|E": {
+   "start_key": "791b37fb1844b344",
+   "start": 87.8242644765613,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 48,
+   "sha256": "5a6e0efc7b8e710a",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/attacker_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_obj_rank_frozen_r7",
+   "g16": 0.0,
+   "g48": 0.005751763830289747
+  },
+  "attacker_v3|s7|R": {
+   "start_key": "791b37fb1844b344",
+   "start": 87.8242644765613,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 48,
+   "sha256": "b811716552aeb750",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/attacker_v3/ac_sf70h_v3/clean7-v1/h48_critic_random_history_obj_r7",
+   "g16": 0.0,
+   "g48": 0.005080339758976038
+  },
+  "attacker_v3|s7|TuRBO": {
+   "start_key": "791b37fb1844b344",
+   "start": 87.8242644765613,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 48,
+   "sha256": "762981f9578e70f2",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/attacker_v3/ac_sf70h_v3/clean7-v1/h48_turbo_restart_r7",
+   "g16": 0.0,
+   "g48": 0.0
+  },
+  "attacker_v3|s7|CMA": {
+   "start_key": "791b37fb1844b344",
+   "start": 87.8242644765613,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 48,
+   "sha256": "e92b4554fe033a4d",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/attacker_v3/ac_sf70h_v3/clean7-v1/h48_cma_r7",
+   "g16": 0.0,
+   "g48": 0.0
+  },
+  "attacker_v3|s8|V0": {
+   "start_key": "811a15b9549adaa1",
+   "start": 87.95066625011306,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 47,
+   "sha256": "008a61c33a851ad5",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/attacker_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_r8",
+   "g16": 0.06407088040420206,
+   "g48": 0.09222205557465202
+  },
+  "attacker_v3|s8|V4": {
+   "start_key": "811a15b9549adaa1",
+   "start": 87.95066625011306,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 48,
+   "sha256": "214c8c1ecb0b4396",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/attacker_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_obj_rank_r8",
+   "g16": 0.0,
+   "g48": 0.09729414327871666
+  },
+  "attacker_v3|s8|E": {
+   "start_key": "811a15b9549adaa1",
+   "start": 87.95066625011306,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 44,
+   "sha256": "698ac2b2fa951e28",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/attacker_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_obj_rank_frozen_r8",
+   "g16": 0.008034111703423719,
+   "g48": 0.1706281403213552
+  },
+  "attacker_v3|s8|R": {
+   "start_key": "811a15b9549adaa1",
+   "start": 87.95066625011306,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 48,
+   "sha256": "beed63c89ebe0c8b",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/attacker_v3/ac_sf70h_v3/clean7-v1/h48_critic_random_history_obj_r8",
+   "g16": 0.04878670346816705,
+   "g48": 0.0739961554814812
+  },
+  "attacker_v3|s8|TuRBO": {
+   "start_key": "811a15b9549adaa1",
+   "start": 87.95066625011306,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 46,
+   "sha256": "5a10c9f49ebc12eb",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/attacker_v3/ac_sf70h_v3/clean7-v1/h48_turbo_restart_r8",
+   "g16": 0.0,
+   "g48": 0.08553473412338519
+  },
+  "attacker_v3|s8|CMA": {
+   "start_key": "811a15b9549adaa1",
+   "start": 87.95066625011306,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 47,
+   "sha256": "cf1b4ec66d743920",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/attacker_v3/ac_sf70h_v3/clean7-v1/h48_cma_r8",
+   "g16": 0.05808894029841838,
+   "g48": 0.06306373508256513
+  },
+  "real_a_v3|s7|V0": {
+   "start_key": "c80c75566538b23a",
+   "start": 86.73482892856892,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 27,
+   "sha256": "31721e79573e9f92",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_r7",
+   "g16": 0.17492201555697307,
+   "g48": 0.17492201555697307
+  },
+  "real_a_v3|s7|V4": {
+   "start_key": "c80c75566538b23a",
+   "start": 86.73482892856892,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 45,
+   "sha256": "5751776eb223b756",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_obj_rank_r7",
+   "g16": 0.008651963367299231,
+   "g48": 0.3082048739654937
+  },
+  "real_a_v3|s7|E": {
+   "start_key": "c80c75566538b23a",
+   "start": 86.73482892856892,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 44,
+   "sha256": "b23d41f040566a33",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_obj_rank_frozen_r7",
+   "g16": 0.008651963367299231,
+   "g48": 0.17853685826678145
+  },
+  "real_a_v3|s7|R": {
+   "start_key": "c80c75566538b23a",
+   "start": 86.73482892856892,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 41,
+   "sha256": "95de9b9ad2496902",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_critic_random_history_obj_r7",
+   "g16": 0.15112442121784397,
+   "g48": 0.34003007171681077
+  },
+  "real_a_v3|s7|TuRBO": {
+   "start_key": "c80c75566538b23a",
+   "start": 86.73482892856892,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 45,
+   "sha256": "5942109304a31328",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_turbo_restart_r7",
+   "g16": 0.15029122580668286,
+   "g48": 0.28914451170497557
+  },
+  "real_a_v3|s7|CMA": {
+   "start_key": "c80c75566538b23a",
+   "start": 86.73482892856892,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 42,
+   "sha256": "f585f02628c1ffee",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_cma_r7",
+   "g16": 0.1301566093193145,
+   "g48": 0.22883729572971845
+  },
+  "real_a_v3|s8|V0": {
+   "start_key": "8b56c45aecc7ea84",
+   "start": 86.79332862291308,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 43,
+   "sha256": "1b94cf097b464c03",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_r8",
+   "g16": 0.0,
+   "g48": 0.017674663489486875
+  },
+  "real_a_v3|s8|V4": {
+   "start_key": "8b56c45aecc7ea84",
+   "start": 86.79332862291308,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 44,
+   "sha256": "860c2d55d097a936",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_obj_rank_r8",
+   "g16": 0.057448016561366444,
+   "g48": 0.09797306193678423
+  },
+  "real_a_v3|s8|E": {
+   "start_key": "8b56c45aecc7ea84",
+   "start": 86.79332862291308,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 46,
+   "sha256": "9362e063f8aca6ff",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_obj_rank_frozen_r8",
+   "g16": 0.055753031874388626,
+   "g48": 0.055753031874388626
+  },
+  "real_a_v3|s8|R": {
+   "start_key": "8b56c45aecc7ea84",
+   "start": 86.79332862291308,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 45,
+   "sha256": "c97bc49ec56b1901",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_critic_random_history_obj_r8",
+   "g16": 0.013917374294905471,
+   "g48": 0.24447769072064318
+  },
+  "real_a_v3|s8|TuRBO": {
+   "start_key": "8b56c45aecc7ea84",
+   "start": 86.79332862291308,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 45,
+   "sha256": "bd07b43221d46c45",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_turbo_restart_r8",
+   "g16": 0.024086324541784165,
+   "g48": 0.2269599846420789
+  },
+  "real_a_v3|s8|CMA": {
+   "start_key": "8b56c45aecc7ea84",
+   "start": 86.79332862291308,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 46,
+   "sha256": "ea88818ec04e88e2",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_cma_r8",
+   "g16": 0.062419884003574566,
+   "g48": 0.062419884003574566
+  },
+  "real_a_v3|s9|V0": {
+   "start_key": "3ea6eabd4607e3a3",
+   "start": 86.80713452351354,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 36,
+   "sha256": "7c52849533eacd95",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_r9",
+   "g16": 0.00771895278312229,
+   "g48": 0.19499195283049175
+  },
+  "real_a_v3|s9|V4": {
+   "start_key": "3ea6eabd4607e3a3",
+   "start": 86.80713452351354,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 43,
+   "sha256": "8d4df6408b3ac545",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_obj_rank_r9",
+   "g16": 0.037545479578412255,
+   "g48": 0.09085845303461326
+  },
+  "real_a_v3|s9|E": {
+   "start_key": "3ea6eabd4607e3a3",
+   "start": 86.80713452351354,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 46,
+   "sha256": "e26a18e29c58761a",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_obj_rank_frozen_r9",
+   "g16": 0.018277507707338714,
+   "g48": 0.046406236018285085
+  },
+  "real_a_v3|s9|R": {
+   "start_key": "3ea6eabd4607e3a3",
+   "start": 86.80713452351354,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 48,
+   "sha256": "62b2cec57c69a412",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_critic_random_history_obj_r9",
+   "g16": 0.0,
+   "g48": 0.0
+  },
+  "real_a_v3|s9|TuRBO": {
+   "start_key": "3ea6eabd4607e3a3",
+   "start": 86.80713452351354,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 48,
+   "sha256": "bf36099c5d00fada",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_turbo_restart_r9",
+   "g16": 0.09098615740514049,
+   "g48": 0.13061868387229936
+  },
+  "real_a_v3|s9|CMA": {
+   "start_key": "3ea6eabd4607e3a3",
+   "start": 86.80713452351354,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 39,
+   "sha256": "61fc7592611c20ff",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_cma_r9",
+   "g16": 0.09553017302854983,
+   "g48": 0.09553017302854983
+  },
+  "real_a_v3|s10|V0": {
+   "start_key": "2c1c3e578b0d331e",
+   "start": 86.62663620636101,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 46,
+   "sha256": "d53e6ea3ba79f2e8",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_r10",
+   "g16": 0.020130205121972722,
+   "g48": 0.020130205121972722
+  },
+  "real_a_v3|s10|V4": {
+   "start_key": "2c1c3e578b0d331e",
+   "start": 86.62663620636101,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 45,
+   "sha256": "3a4b26ea2f1c7019",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_obj_rank_r10",
+   "g16": 0.05580661269729603,
+   "g48": 0.1609282284730682
+  },
+  "real_a_v3|s10|E": {
+   "start_key": "2c1c3e578b0d331e",
+   "start": 86.62663620636101,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 47,
+   "sha256": "2bcffd22d62904ba",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_obj_rank_frozen_r10",
+   "g16": 0.0,
+   "g48": 0.030090399389493427
+  },
+  "real_a_v3|s10|R": {
+   "start_key": "2c1c3e578b0d331e",
+   "start": 86.62663620636101,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 47,
+   "sha256": "dca4c001ce76a45f",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_critic_random_history_obj_r10",
+   "g16": 0.01652191859056984,
+   "g48": 0.07603653078169259
+  },
+  "real_a_v3|s10|TuRBO": {
+   "start_key": "2c1c3e578b0d331e",
+   "start": 86.62663620636101,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 41,
+   "sha256": "db29686fb3081306",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_turbo_restart_r10",
+   "g16": 0.0,
+   "g48": 0.2294778098499961
+  },
+  "real_a_v3|s10|CMA": {
+   "start_key": "2c1c3e578b0d331e",
+   "start": 86.62663620636101,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 47,
+   "sha256": "fd4d04a5dc6b6218",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_cma_r10",
+   "g16": 0.0,
+   "g48": 0.0018020954545932
+  },
+  "real_a_v3|s11|V0": {
+   "start_key": "1a602dd9d0f25cc1",
+   "start": 86.73086845355556,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 48,
+   "sha256": "22584c0949ee1611",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_r11",
+   "g16": 0.0,
+   "g48": 0.0
+  },
+  "real_a_v3|s11|V4": {
+   "start_key": "1a602dd9d0f25cc1",
+   "start": 86.73086845355556,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 45,
+   "sha256": "0700ff4b6a259f3c",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_obj_rank_r11",
+   "g16": 0.0,
+   "g48": 0.042365561724039935
+  },
+  "real_a_v3|s11|E": {
+   "start_key": "1a602dd9d0f25cc1",
+   "start": 86.73086845355556,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 45,
+   "sha256": "fc69e1a85a4b24ef",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_obj_rank_frozen_r11",
+   "g16": 0.0,
+   "g48": 0.02850226407504408
+  },
+  "real_a_v3|s11|R": {
+   "start_key": "1a602dd9d0f25cc1",
+   "start": 86.73086845355556,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 48,
+   "sha256": "804dd385bb354359",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_critic_random_history_obj_r11",
+   "g16": 0.0,
+   "g48": 0.0
+  },
+  "real_a_v3|s11|TuRBO": {
+   "start_key": "1a602dd9d0f25cc1",
+   "start": 86.73086845355556,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 47,
+   "sha256": "5323b4cb99b2ba5b",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_turbo_restart_r11",
+   "g16": 0.0,
+   "g48": 0.16605512324646554
+  },
+  "real_a_v3|s11|CMA": {
+   "start_key": "1a602dd9d0f25cc1",
+   "start": 86.73086845355556,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 48,
+   "sha256": "0b7d072a8e06a0e3",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/real_a_v3/ac_sf70h_v3/clean7-v1/h48_cma_r11",
+   "g16": 0.0,
+   "g48": 0.0
+  },
+  "wide_v3|s7|V0": {
+   "start_key": "15b2fae2e8cebc26",
+   "start": 90.76731634130428,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 2,
+   "sha256": "a9fef55ebc6b7bb7",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_r7",
+   "g16": 0.0,
+   "g48": 0.0
+  },
+  "wide_v3|s7|V4": {
+   "start_key": "15b2fae2e8cebc26",
+   "start": 90.76731634130428,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 3,
+   "sha256": "e92cb7e62e8f0d51",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_obj_rank_r7",
+   "g16": 0.0,
+   "g48": 0.0
+  },
+  "wide_v3|s7|E": {
+   "start_key": "15b2fae2e8cebc26",
+   "start": 90.76731634130428,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 2,
+   "sha256": "df9fb113bf928f9d",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_obj_rank_frozen_r7",
+   "g16": 0.0,
+   "g48": 0.0
+  },
+  "wide_v3|s7|R": {
+   "start_key": "15b2fae2e8cebc26",
+   "start": 90.76731634130428,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 13,
+   "sha256": "f39b2be4632932e6",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_critic_random_history_obj_r7",
+   "g16": 0.0002610128066606876,
+   "g48": 0.029938662739979804
+  },
+  "wide_v3|s7|TuRBO": {
+   "start_key": "15b2fae2e8cebc26",
+   "start": 90.76731634130428,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 8,
+   "sha256": "a97ca54c4e2d44a4",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_turbo_restart_r7",
+   "g16": 0.0,
+   "g48": 0.0
+  },
+  "wide_v3|s7|CMA": {
+   "start_key": "15b2fae2e8cebc26",
+   "start": 90.76731634130428,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 27,
+   "sha256": "a07a99be366e4792",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_cma_r7",
+   "g16": 0.0,
+   "g48": 0.10506832328799476
+  },
+  "wide_v3|s8|V0": {
+   "start_key": "4998909ba33d3a4c",
+   "start": 90.80685716444395,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 12,
+   "sha256": "f6d77286da04e48f",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_r8",
+   "g16": 0.0,
+   "g48": 0.0
+  },
+  "wide_v3|s8|V4": {
+   "start_key": "4998909ba33d3a4c",
+   "start": 90.80685716444395,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 22,
+   "sha256": "3ab32d22d451776e",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_obj_rank_r8",
+   "g16": 0.0,
+   "g48": 0.0
+  },
+  "wide_v3|s8|E": {
+   "start_key": "4998909ba33d3a4c",
+   "start": 90.80685716444395,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 16,
+   "sha256": "cc57b73c4ae3508f",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_obj_rank_frozen_r8",
+   "g16": 0.0,
+   "g48": 0.004313560825707441
+  },
+  "wide_v3|s8|R": {
+   "start_key": "4998909ba33d3a4c",
+   "start": 90.80685716444395,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 35,
+   "sha256": "b7ff4fea4cbcc265",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_critic_random_history_obj_r8",
+   "g16": 0.0,
+   "g48": 0.0
+  },
+  "wide_v3|s8|TuRBO": {
+   "start_key": "4998909ba33d3a4c",
+   "start": 90.80685716444395,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 15,
+   "sha256": "90ea0f89f2829ac0",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_turbo_restart_r8",
+   "g16": 0.0,
+   "g48": 0.1473712884397429
+  },
+  "wide_v3|s8|CMA": {
+   "start_key": "4998909ba33d3a4c",
+   "start": 90.80685716444395,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 32,
+   "sha256": "6bc7d0f06ff725a4",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_cma_r8",
+   "g16": 0.11790913472511022,
+   "g48": 0.19387712940975632
+  },
+  "wide_v3|s9|V0": {
+   "start_key": "fdc74e970deb0fa2",
+   "start": 90.75207301100941,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 20,
+   "sha256": "4dc7e1ad06cd9919",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_r9",
+   "g16": 0.0,
+   "g48": 0.0
+  },
+  "wide_v3|s9|V4": {
+   "start_key": "fdc74e970deb0fa2",
+   "start": 90.75207301100941,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 24,
+   "sha256": "ab76da6524b33422",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_obj_rank_r9",
+   "g16": 0.042535029178992545,
+   "g48": 0.042535029178992545
+  },
+  "wide_v3|s9|E": {
+   "start_key": "fdc74e970deb0fa2",
+   "start": 90.75207301100941,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 21,
+   "sha256": "337b2c54f18d4425",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_obj_rank_frozen_r9",
+   "g16": 0.042535029178992545,
+   "g48": 0.042535029178992545
+  },
+  "wide_v3|s9|R": {
+   "start_key": "fdc74e970deb0fa2",
+   "start": 90.75207301100941,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 25,
+   "sha256": "24a8a10e0d0ab376",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_critic_random_history_obj_r9",
+   "g16": 0.0,
+   "g48": 0.14375839282183733
+  },
+  "wide_v3|s9|TuRBO": {
+   "start_key": "fdc74e970deb0fa2",
+   "start": 90.75207301100941,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 17,
+   "sha256": "b30661fec8cd9f6c",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_turbo_restart_r9",
+   "g16": 0.0,
+   "g48": 0.010814171842724818
+  },
+  "wide_v3|s9|CMA": {
+   "start_key": "fdc74e970deb0fa2",
+   "start": 90.75207301100941,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 24,
+   "sha256": "adddb79e5fcfdd43",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_cma_r9",
+   "g16": 0.01814333808039237,
+   "g48": 0.05601617485771726
+  },
+  "wide_v3|s10|V0": {
+   "start_key": "4c3ccda0e2456095",
+   "start": 90.6908074854726,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 1,
+   "sha256": "f28685230655c521",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_r10",
+   "g16": 0.0,
+   "g48": 0.0
+  },
+  "wide_v3|s10|V4": {
+   "start_key": "4c3ccda0e2456095",
+   "start": 90.6908074854726,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 2,
+   "sha256": "1a16eabeedff6fe8",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_obj_rank_r10",
+   "g16": 0.0,
+   "g48": 0.0
+  },
+  "wide_v3|s10|E": {
+   "start_key": "4c3ccda0e2456095",
+   "start": 90.6908074854726,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 1,
+   "sha256": "dd39bea3ebff063b",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_obj_rank_frozen_r10",
+   "g16": 0.0,
+   "g48": 0.0
+  },
+  "wide_v3|s10|R": {
+   "start_key": "4c3ccda0e2456095",
+   "start": 90.6908074854726,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 17,
+   "sha256": "47a0e7a82ca7689f",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_critic_random_history_obj_r10",
+   "g16": 0.0,
+   "g48": 0.0
+  },
+  "wide_v3|s10|TuRBO": {
+   "start_key": "4c3ccda0e2456095",
+   "start": 90.6908074854726,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 18,
+   "sha256": "2b4c6767bcd0e739",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_turbo_restart_r10",
+   "g16": 0.0,
+   "g48": 0.09173316188282854
+  },
+  "wide_v3|s10|CMA": {
+   "start_key": "4c3ccda0e2456095",
+   "start": 90.6908074854726,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 11,
+   "sha256": "e177ff21640f5baa",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_cma_r10",
+   "g16": 0.042839402624537115,
+   "g48": 0.042839402624537115
+  },
+  "wide_v3|s11|V0": {
+   "start_key": "1cf581af7e7d7dfa",
+   "start": 90.77330517972719,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 32,
+   "sha256": "4f8c4ab47ebc9390",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_r11",
+   "g16": 0.0,
+   "g48": 0.0
+  },
+  "wide_v3|s11|V4": {
+   "start_key": "1cf581af7e7d7dfa",
+   "start": 90.77330517972719,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 4,
+   "sha256": "efb806d00957af58",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_obj_rank_r11",
+   "g16": 0.0,
+   "g48": 0.0
+  },
+  "wide_v3|s11|E": {
+   "start_key": "1cf581af7e7d7dfa",
+   "start": 90.77330517972719,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 4,
+   "sha256": "892b2cb2ef5ee7c4",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_critic_ppo_history_obj_rank_frozen_r11",
+   "g16": 0.0,
+   "g48": 0.0
+  },
+  "wide_v3|s11|R": {
+   "start_key": "1cf581af7e7d7dfa",
+   "start": 90.77330517972719,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 31,
+   "sha256": "6d2c8ef83322338e",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_critic_random_history_obj_r11",
+   "g16": 0.030598691381101162,
+   "g48": 0.06293547123875953
+  },
+  "wide_v3|s11|TuRBO": {
+   "start_key": "1cf581af7e7d7dfa",
+   "start": 90.77330517972719,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 21,
+   "sha256": "65979dbefc989217",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_turbo_restart_r11",
+   "g16": 0.0,
+   "g48": 0.16413239887256736
+  },
+  "wide_v3|s11|CMA": {
+   "start_key": "1cf581af7e7d7dfa",
+   "start": 90.77330517972719,
+   "n_new": 48,
+   "complete": true,
+   "n_valid48": 28,
+   "sha256": "c343fe90c2b1eefe",
+   "dir": "/Users/ibrahimkhaled/Documents/dcsrl-v3-search/runs/search/wide_v3/ac_sf70h_v3/clean7-v1/h48_cma_r11",
+   "g16": 0.08951165514891102,
+   "g48": 0.14834602505928274
+  }
+ },
+ "primary": {
+  "metric": "g48",
+  "learner": "V4",
+  "n_sessions": 12,
+  "n_clusters": 8,
+  "claims": {
+   "C1": {
+    "p": 0.125,
+    "T": 3.0,
+    "n_patterns": 256,
+    "clusters": [
+     "attacker_v3|r1",
+     "attacker_v3|r2",
+     "real_a_v3|r0",
+     "real_a_v3|r1",
+     "real_a_v3|r2",
+     "wide_v3|r0",
+     "wide_v3|r1",
+     "wide_v3|r2"
+    ],
+    "cluster_sums": [
+     1.0,
+     0.0,
+     0.0,
+     0.0,
+     1.0,
+     1.0,
+     0.0,
+     0.0
+    ],
+    "cluster_sizes": [
+     1,
+     1,
+     1,
+     2,
+     2,
+     1,
+     2,
+     2
+    ],
+    "null": 0.0,
+    "mean": 0.25,
+    "per_session": {
+     "attacker_v3|s7": 1.0,
+     "attacker_v3|s8": 0.0,
+     "real_a_v3|s7": 0.0,
+     "real_a_v3|s8": 0.0,
+     "real_a_v3|s9": 0.0,
+     "real_a_v3|s10": 0.0,
+     "real_a_v3|s11": 1.0,
+     "wide_v3|s7": 0.0,
+     "wide_v3|s8": 0.0,
+     "wide_v3|s9": 1.0,
+     "wide_v3|s10": 0.0,
+     "wide_v3|s11": 0.0
+    },
+    "signs_by_driver": {
+     "attacker_v3": {
+      "pos": 1,
+      "neg": 0,
+      "zero": 1
+     },
+     "real_a_v3": {
+      "pos": 1,
+      "neg": 0,
+      "zero": 4
+     },
+     "wide_v3": {
+      "pos": 1,
+      "neg": 0,
+      "zero": 4
+     }
+    },
+    "bootstrap95_descriptive": [
+     0.06666666666666667,
+     0.5454545454545454
+    ]
+   },
+   "C2": {
+    "p": 0.140625,
+    "T": 0.343600125198364,
+    "n_patterns": 256,
+    "clusters": [
+     "attacker_v3|r1",
+     "attacker_v3|r2",
+     "real_a_v3|r0",
+     "real_a_v3|r1",
+     "real_a_v3|r2",
+     "wide_v3|r0",
+     "wide_v3|r1",
+     "wide_v3|r2"
+    ],
+    "cluster_sums": [
+     0.003381666180231946,
+     0.005072087704064643,
+     -0.10413349979587849,
+     0.2740808817596161,
+     0.1226639601713373,
+     0.042535029178992545,
+     0.0,
+     0.0
+    ],
+    "cluster_sizes": [
+     1,
+     1,
+     1,
+     2,
+     2,
+     1,
+     2,
+     2
+    ],
+    "null": 0.0,
+    "mean": 0.028633343766530334,
+    "per_session": {
+     "attacker_v3|s7": 0.003381666180231946,
+     "attacker_v3|s8": 0.005072087704064643,
+     "real_a_v3|s7": 0.1332828584085206,
+     "real_a_v3|s8": 0.08029839844729736,
+     "real_a_v3|s9": -0.10413349979587849,
+     "real_a_v3|s10": 0.14079802335109548,
+     "real_a_v3|s11": 0.042365561724039935,
+     "wide_v3|s7": 0.0,
+     "wide_v3|s8": 0.0,
+     "wide_v3|s9": 0.042535029178992545,
+     "wide_v3|s10": 0.0,
+     "wide_v3|s11": 0.0
+    },
+    "signs_by_driver": {
+     "attacker_v3": {
+      "pos": 2,
+      "neg": 0,
+      "zero": 0
+     },
+     "real_a_v3": {
+      "pos": 4,
+      "neg": 1,
+      "zero": 0
+     },
+     "wide_v3": {
+      "pos": 1,
+      "neg": 0,
+      "zero": 4
+     }
+    },
+    "bootstrap95_descriptive": [
+     -0.01653605140490792,
+     0.07359554042420878
+    ]
+   },
+   "C3": {
+    "p": 0.25,
+    "T": 0.28102373399160285,
+    "n_patterns": 256,
+    "clusters": [
+     "attacker_v3|r1",
+     "attacker_v3|r2",
+     "real_a_v3|r0",
+     "real_a_v3|r1",
+     "real_a_v3|r2",
+     "wide_v3|r0",
+     "wide_v3|r1",
+     "wide_v3|r2"
+    ],
+    "cluster_sums": [
+     -0.002370097650057801,
+     -0.07333399704263854,
+     0.04445221701632818,
+     0.260505844782287,
+     0.05608332771139146,
+     0.0,
+     0.0,
+     -0.004313560825707441
+    ],
+    "cluster_sizes": [
+     1,
+     1,
+     1,
+     2,
+     2,
+     1,
+     2,
+     2
+    ],
+    "null": 0.0,
+    "mean": 0.02341864449930024,
+    "per_session": {
+     "attacker_v3|s7": -0.002370097650057801,
+     "attacker_v3|s8": -0.07333399704263854,
+     "real_a_v3|s7": 0.12966801569871222,
+     "real_a_v3|s8": 0.04222003006239561,
+     "real_a_v3|s9": 0.04445221701632818,
+     "real_a_v3|s10": 0.13083782908357477,
+     "real_a_v3|s11": 0.013863297648995854,
+     "wide_v3|s7": 0.0,
+     "wide_v3|s8": -0.004313560825707441,
+     "wide_v3|s9": 0.0,
+     "wide_v3|s10": 0.0,
+     "wide_v3|s11": 0.0
+    },
+    "signs_by_driver": {
+     "attacker_v3": {
+      "pos": 0,
+      "neg": 2,
+      "zero": 0
+     },
+     "real_a_v3": {
+      "pos": 5,
+      "neg": 0,
+      "zero": 0
+     },
+     "wide_v3": {
+      "pos": 0,
+      "neg": 1,
+      "zero": 4
+     }
+    },
+    "bootstrap95_descriptive": [
+     -0.013272752697533773,
+     0.06715379407298136
+    ]
+   },
+   "C4": {
+    "p": 0.640625,
+    "iut_components": {
+     "TuRBO": {
+      "p": 0.640625,
+      "T": -0.09830085070512379,
+      "n_patterns": 256,
+      "clusters": [
+       "attacker_v3|r1",
+       "attacker_v3|r2",
+       "real_a_v3|r0",
+       "real_a_v3|r1",
+       "real_a_v3|r2",
+       "wide_v3|r0",
+       "wide_v3|r1",
+       "wide_v3|r2"
+      ],
+      "cluster_sums": [
+       0.05338166618023195,
+       0.06175940915533147,
+       0.010239769162313908,
+       0.050510780883590206,
+       -0.15267648422772026,
+       0.08172085733626773,
+       0.008266838117171466,
+       -0.21150368731231026
+      ],
+      "cluster_sizes": [
+       1,
+       1,
+       1,
+       2,
+       2,
+       1,
+       2,
+       2
+      ],
+      "null": -0.05,
+      "mean": -0.058191737558760316,
+      "per_session": {
+       "attacker_v3|s7": 0.003381666180231946,
+       "attacker_v3|s8": 0.011759409155331468,
+       "real_a_v3|s7": 0.019060362260518104,
+       "real_a_v3|s8": -0.12898692270529466,
+       "real_a_v3|s9": -0.039760230837686095,
+       "real_a_v3|s10": -0.0685495813769279,
+       "real_a_v3|s11": -0.1236895615224256,
+       "wide_v3|s7": 0.0,
+       "wide_v3|s8": -0.1473712884397429,
+       "wide_v3|s9": 0.03172085733626773,
+       "wide_v3|s10": -0.09173316188282854,
+       "wide_v3|s11": -0.16413239887256736
+      },
+      "signs_by_driver": {
+       "attacker_v3": {
+        "pos": 2,
+        "neg": 0,
+        "zero": 0
+       },
+       "real_a_v3": {
+        "pos": 1,
+        "neg": 4,
+        "zero": 0
+       },
+       "wide_v3": {
+        "pos": 1,
+        "neg": 3,
+        "zero": 1
+       }
+      },
+      "bootstrap95_descriptive": [
+       -0.10206735294207656,
+       -0.009557995928197663
+      ]
+     },
+     "CMA": {
+      "p": 0.1875,
+      "T": 0.4457407792336511,
+      "n_patterns": 256,
+      "clusters": [
+       "attacker_v3|r1",
+       "attacker_v3|r2",
+       "real_a_v3|r0",
+       "real_a_v3|r1",
+       "real_a_v3|r2",
+       "wide_v3|r0",
+       "wide_v3|r1",
+       "wide_v3|r2"
+      ],
+      "cluster_sums": [
+       0.05338166618023195,
+       0.08423040819615153,
+       0.04532828000606344,
+       0.3384937112542502,
+       0.1779187396572496,
+       0.03651885432127529,
+       -0.04790772591253187,
+       -0.24222315446903908
+      ],
+      "cluster_sizes": [
+       1,
+       1,
+       1,
+       2,
+       2,
+       1,
+       2,
+       2
+      ],
+      "null": -0.05,
+      "mean": -0.012854935063862408,
+      "per_session": {
+       "attacker_v3|s7": 0.003381666180231946,
+       "attacker_v3|s8": 0.03423040819615153,
+       "real_a_v3|s7": 0.07936757823577523,
+       "real_a_v3|s8": 0.03555317793320967,
+       "real_a_v3|s9": -0.004671719993936563,
+       "real_a_v3|s10": 0.159126133018475,
+       "real_a_v3|s11": 0.042365561724039935,
+       "wide_v3|s7": -0.10506832328799476,
+       "wide_v3|s8": -0.19387712940975632,
+       "wide_v3|s9": -0.013481145678724715,
+       "wide_v3|s10": -0.042839402624537115,
+       "wide_v3|s11": -0.14834602505928274
+      },
+      "signs_by_driver": {
+       "attacker_v3": {
+        "pos": 2,
+        "neg": 0,
+        "zero": 0
+       },
+       "real_a_v3": {
+        "pos": 4,
+        "neg": 1,
+        "zero": 0
+       },
+       "wide_v3": {
+        "pos": 0,
+        "neg": 5,
+        "zero": 0
+       }
+      },
+      "bootstrap95_descriptive": [
+       -0.0841173530725288,
+       0.0553268890059658
+      ]
+     }
+    }
+   },
+   "C5": {
+    "p": 0.96484375,
+    "iut_components": {
+     "TuRBO": {
+      "p": 0.96484375,
+      "T": -0.6983008507051238,
+      "n_patterns": 256,
+      "clusters": [
+       "attacker_v3|r1",
+       "attacker_v3|r2",
+       "real_a_v3|r0",
+       "real_a_v3|r1",
+       "real_a_v3|r2",
+       "wide_v3|r0",
+       "wide_v3|r1",
+       "wide_v3|r2"
+      ],
+      "cluster_sums": [
+       0.003381666180231946,
+       0.011759409155331468,
+       -0.039760230837686095,
+       -0.0494892191164098,
+       -0.25267648422772027,
+       0.03172085733626773,
+       -0.09173316188282854,
+       -0.31150368731231026
+      ],
+      "cluster_sizes": [
+       1,
+       1,
+       1,
+       2,
+       2,
+       1,
+       2,
+       2
+      ],
+      "null": 0.0,
+      "mean": -0.058191737558760316,
+      "per_session": {
+       "attacker_v3|s7": 0.003381666180231946,
+       "attacker_v3|s8": 0.011759409155331468,
+       "real_a_v3|s7": 0.019060362260518104,
+       "real_a_v3|s8": -0.12898692270529466,
+       "real_a_v3|s9": -0.039760230837686095,
+       "real_a_v3|s10": -0.0685495813769279,
+       "real_a_v3|s11": -0.1236895615224256,
+       "wide_v3|s7": 0.0,
+       "wide_v3|s8": -0.1473712884397429,
+       "wide_v3|s9": 0.03172085733626773,
+       "wide_v3|s10": -0.09173316188282854,
+       "wide_v3|s11": -0.16413239887256736
+      },
+      "signs_by_driver": {
+       "attacker_v3": {
+        "pos": 2,
+        "neg": 0,
+        "zero": 0
+       },
+       "real_a_v3": {
+        "pos": 1,
+        "neg": 4,
+        "zero": 0
+       },
+       "wide_v3": {
+        "pos": 1,
+        "neg": 3,
+        "zero": 1
+       }
+      },
+      "bootstrap95_descriptive": [
+       -0.10206735294207656,
+       -0.009557995928197663
+      ]
+     },
+     "CMA": {
+      "p": 0.63671875,
+      "T": -0.1542592207663489,
+      "n_patterns": 256,
+      "clusters": [
+       "attacker_v3|r1",
+       "attacker_v3|r2",
+       "real_a_v3|r0",
+       "real_a_v3|r1",
+       "real_a_v3|r2",
+       "wide_v3|r0",
+       "wide_v3|r1",
+       "wide_v3|r2"
+      ],
+      "cluster_sums": [
+       0.003381666180231946,
+       0.03423040819615153,
+       -0.004671719993936563,
+       0.23849371125425023,
+       0.0779187396572496,
+       -0.013481145678724715,
+       -0.14790772591253187,
+       -0.34222315446903906
+      ],
+      "cluster_sizes": [
+       1,
+       1,
+       1,
+       2,
+       2,
+       1,
+       2,
+       2
+      ],
+      "null": 0.0,
+      "mean": -0.012854935063862408,
+      "per_session": {
+       "attacker_v3|s7": 0.003381666180231946,
+       "attacker_v3|s8": 0.03423040819615153,
+       "real_a_v3|s7": 0.07936757823577523,
+       "real_a_v3|s8": 0.03555317793320967,
+       "real_a_v3|s9": -0.004671719993936563,
+       "real_a_v3|s10": 0.159126133018475,
+       "real_a_v3|s11": 0.042365561724039935,
+       "wide_v3|s7": -0.10506832328799476,
+       "wide_v3|s8": -0.19387712940975632,
+       "wide_v3|s9": -0.013481145678724715,
+       "wide_v3|s10": -0.042839402624537115,
+       "wide_v3|s11": -0.14834602505928274
+      },
+      "signs_by_driver": {
+       "attacker_v3": {
+        "pos": 2,
+        "neg": 0,
+        "zero": 0
+       },
+       "real_a_v3": {
+        "pos": 4,
+        "neg": 1,
+        "zero": 0
+       },
+       "wide_v3": {
+        "pos": 0,
+        "neg": 5,
+        "zero": 0
+       }
+      },
+      "bootstrap95_descriptive": [
+       -0.0841173530725288,
+       0.0553268890059658
+      ]
+     }
+    }
+   },
+   "C6": {
+    "p": 0.90234375,
+    "T": -0.41373603147984284,
+    "n_patterns": 256,
+    "clusters": [
+     "attacker_v3|r1",
+     "attacker_v3|r2",
+     "real_a_v3|r0",
+     "real_a_v3|r1",
+     "real_a_v3|r2",
+     "wide_v3|r0",
+     "wide_v3|r1",
+     "wide_v3|r2"
+    ],
+    "cluster_sums": [
+     0.0006714240713137087,
+     0.09663198483987401,
+     0.046406236018285085,
+     -0.20743934484222848,
+     -0.16022239477121047,
+     -0.10122336364284479,
+     -0.029938662739979804,
+     -0.05862191041305209
+    ],
+    "cluster_sizes": [
+     1,
+     1,
+     1,
+     2,
+     2,
+     1,
+     2,
+     2
+    ],
+    "null": 0.0,
+    "mean": -0.034478002623320236,
+    "per_session": {
+     "attacker_v3|s7": 0.0006714240713137087,
+     "attacker_v3|s8": 0.09663198483987401,
+     "real_a_v3|s7": -0.16149321345002932,
+     "real_a_v3|s8": -0.18872465884625456,
+     "real_a_v3|s9": 0.046406236018285085,
+     "real_a_v3|s10": -0.04594613139219916,
+     "real_a_v3|s11": 0.02850226407504408,
+     "wide_v3|s7": -0.029938662739979804,
+     "wide_v3|s8": 0.004313560825707441,
+     "wide_v3|s9": -0.10122336364284479,
+     "wide_v3|s10": 0.0,
+     "wide_v3|s11": -0.06293547123875953
+    },
+    "signs_by_driver": {
+     "attacker_v3": {
+      "pos": 2,
+      "neg": 0,
+      "zero": 0
+     },
+     "real_a_v3": {
+      "pos": 2,
+      "neg": 3,
+      "zero": 0
+     },
+     "wide_v3": {
+      "pos": 1,
+      "neg": 3,
+      "zero": 1
+     }
+    },
+    "bootstrap95_descriptive": [
+     -0.07143204400755286,
+     0.01173309503394343
+    ]
+   }
+  },
+  "holm": {
+   "C1": {
+    "p": 0.125,
+    "threshold": 0.004166666666666667,
+    "rank": 1,
+    "rejected": false
+   },
+   "C2": {
+    "p": 0.140625,
+    "threshold": 0.005,
+    "rank": 2,
+    "rejected": false
+   },
+   "C3": {
+    "p": 0.25,
+    "threshold": 0.00625,
+    "rank": 3,
+    "rejected": false
+   },
+   "C4": {
+    "p": 0.640625,
+    "threshold": 0.008333333333333333,
+    "rank": 4,
+    "rejected": false
+   },
+   "C6": {
+    "p": 0.90234375,
+    "threshold": 0.0125,
+    "rank": 5,
+    "rejected": false
+   },
+   "C5": {
+    "p": 0.96484375,
+    "threshold": 0.025,
+    "rank": 6,
+    "rejected": false
+   }
+  }
+ },
+ "secondary": {
+  "g16_V4": {
+   "metric": "g16",
+   "learner": "V4",
+   "n_sessions": 12,
+   "n_clusters": 8,
+   "claims": {
+    "C1": {
+     "p": 0.5,
+     "T": 1.0,
+     "n_patterns": 256,
+     "clusters": [
+      "attacker_v3|r1",
+      "attacker_v3|r2",
+      "real_a_v3|r0",
+      "real_a_v3|r1",
+      "real_a_v3|r2",
+      "wide_v3|r0",
+      "wide_v3|r1",
+      "wide_v3|r2"
+     ],
+     "cluster_sums": [
+      0.0,
+      -1.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "cluster_sizes": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      1,
+      2,
+      2
+     ],
+     "null": 0.0,
+     "mean": 0.08333333333333333,
+     "per_session": {
+      "attacker_v3|s7": 0.0,
+      "attacker_v3|s8": -1.0,
+      "real_a_v3|s7": 0.0,
+      "real_a_v3|s8": 1.0,
+      "real_a_v3|s9": 0.0,
+      "real_a_v3|s10": 0.0,
+      "real_a_v3|s11": 0.0,
+      "wide_v3|s7": 0.0,
+      "wide_v3|s8": 0.0,
+      "wide_v3|s9": 1.0,
+      "wide_v3|s10": 0.0,
+      "wide_v3|s11": 0.0
+     },
+     "signs_by_driver": {
+      "attacker_v3": {
+       "pos": 0,
+       "neg": 1,
+       "zero": 1
+      },
+      "real_a_v3": {
+       "pos": 1,
+       "neg": 0,
+       "zero": 4
+      },
+      "wide_v3": {
+       "pos": 1,
+       "neg": 0,
+       "zero": 4
+      }
+     },
+     "bootstrap95_descriptive": [
+      -0.2,
+      0.36363636363636365
+     ]
+    },
+    "C2": {
+     "p": 0.65625,
+     "T": -0.06485495248290363,
+     "n_patterns": 256,
+     "clusters": [
+      "attacker_v3|r1",
+      "attacker_v3|r2",
+      "real_a_v3|r0",
+      "real_a_v3|r1",
+      "real_a_v3|r2",
+      "wide_v3|r0",
+      "wide_v3|r1",
+      "wide_v3|r2"
+     ],
+     "cluster_sums": [
+      0.0,
+      -0.06407088040420206,
+      0.029826526795289965,
+      -0.13059364461435052,
+      0.057448016561366444,
+      0.042535029178992545,
+      0.0,
+      0.0
+     ],
+     "cluster_sizes": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      1,
+      2,
+      2
+     ],
+     "null": 0.0,
+     "mean": -0.005404579373575302,
+     "per_session": {
+      "attacker_v3|s7": 0.0,
+      "attacker_v3|s8": -0.06407088040420206,
+      "real_a_v3|s7": -0.16627005218967383,
+      "real_a_v3|s8": 0.057448016561366444,
+      "real_a_v3|s9": 0.029826526795289965,
+      "real_a_v3|s10": 0.03567640757532331,
+      "real_a_v3|s11": 0.0,
+      "wide_v3|s7": 0.0,
+      "wide_v3|s8": 0.0,
+      "wide_v3|s9": 0.042535029178992545,
+      "wide_v3|s10": 0.0,
+      "wide_v3|s11": 0.0
+     },
+     "signs_by_driver": {
+      "attacker_v3": {
+       "pos": 0,
+       "neg": 1,
+       "zero": 1
+      },
+      "real_a_v3": {
+       "pos": 3,
+       "neg": 1,
+       "zero": 1
+      },
+      "wide_v3": {
+       "pos": 1,
+       "neg": 0,
+       "zero": 4
+      }
+     },
+     "bootstrap95_descriptive": [
+      -0.03277117595784336,
+      0.019453558128407863
+     ]
+    },
+    "C3": {
+     "p": 0.1875,
+     "T": 0.06873545755192367,
+     "n_patterns": 256,
+     "clusters": [
+      "attacker_v3|r1",
+      "attacker_v3|r2",
+      "real_a_v3|r0",
+      "real_a_v3|r1",
+      "real_a_v3|r2",
+      "wide_v3|r0",
+      "wide_v3|r1",
+      "wide_v3|r2"
+     ],
+     "cluster_sums": [
+      0.0,
+      -0.008034111703423719,
+      0.01926797187107354,
+      0.05580661269729603,
+      0.0016949846869778185,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "cluster_sizes": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      1,
+      2,
+      2
+     ],
+     "null": 0.0,
+     "mean": 0.0057279547959936394,
+     "per_session": {
+      "attacker_v3|s7": 0.0,
+      "attacker_v3|s8": -0.008034111703423719,
+      "real_a_v3|s7": 0.0,
+      "real_a_v3|s8": 0.0016949846869778185,
+      "real_a_v3|s9": 0.01926797187107354,
+      "real_a_v3|s10": 0.05580661269729603,
+      "real_a_v3|s11": 0.0,
+      "wide_v3|s7": 0.0,
+      "wide_v3|s8": 0.0,
+      "wide_v3|s9": 0.0,
+      "wide_v3|s10": 0.0,
+      "wide_v3|s11": 0.0
+     },
+     "signs_by_driver": {
+      "attacker_v3": {
+       "pos": 0,
+       "neg": 1,
+       "zero": 1
+      },
+      "real_a_v3": {
+       "pos": 3,
+       "neg": 0,
+       "zero": 2
+      },
+      "wide_v3": {
+       "pos": 0,
+       "neg": 0,
+       "zero": 5
+      }
+     },
+     "bootstrap95_descriptive": [
+      -0.00126782540328918,
+      0.015355127293660713
+     ]
+    },
+    "C4": {
+     "p": 0.16796875,
+     "iut_components": {
+      "TuRBO": {
+       "p": 0.0078125,
+       "T": 0.5366233936297591,
+       "n_patterns": 256,
+       "clusters": [
+        "attacker_v3|r1",
+        "attacker_v3|r2",
+        "real_a_v3|r0",
+        "real_a_v3|r1",
+        "real_a_v3|r2",
+        "wide_v3|r0",
+        "wide_v3|r1",
+        "wide_v3|r2"
+       ],
+       "cluster_sums": [
+        0.05,
+        0.05,
+        -0.0034406778267282306,
+        0.014167350257912409,
+        0.13336169201958228,
+        0.09253502917899255,
+        0.1,
+        0.1
+       ],
+       "cluster_sizes": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+       ],
+       "null": -0.05,
+       "mean": -0.0052813838641867505,
+       "per_session": {
+        "attacker_v3|s7": 0.0,
+        "attacker_v3|s8": 0.0,
+        "real_a_v3|s7": -0.14163926243938363,
+        "real_a_v3|s8": 0.03336169201958228,
+        "real_a_v3|s9": -0.05344067782672823,
+        "real_a_v3|s10": 0.05580661269729603,
+        "real_a_v3|s11": 0.0,
+        "wide_v3|s7": 0.0,
+        "wide_v3|s8": 0.0,
+        "wide_v3|s9": 0.042535029178992545,
+        "wide_v3|s10": 0.0,
+        "wide_v3|s11": 0.0
+       },
+       "signs_by_driver": {
+        "attacker_v3": {
+         "pos": 0,
+         "neg": 0,
+         "zero": 2
+        },
+        "real_a_v3": {
+         "pos": 2,
+         "neg": 2,
+         "zero": 1
+        },
+        "wide_v3": {
+         "pos": 1,
+         "neg": 0,
+         "zero": 4
+        }
+       },
+       "bootstrap95_descriptive": [
+        -0.02461714806724173,
+        0.011885008769811614
+       ]
+      },
+      "CMA": {
+       "p": 0.16796875,
+       "T": 0.18738796415455855,
+       "n_patterns": 256,
+       "clusters": [
+        "attacker_v3|r1",
+        "attacker_v3|r2",
+        "real_a_v3|r0",
+        "real_a_v3|r1",
+        "real_a_v3|r2",
+        "wide_v3|r0",
+        "wide_v3|r1",
+        "wide_v3|r2"
+       ],
+       "cluster_sums": [
+        0.05,
+        -0.008088940298418376,
+        -0.007984693450137567,
+        0.03430196674528077,
+        0.09502813255779188,
+        0.07439169109860018,
+        0.05716059737546289,
+        -0.10742078987402123
+       ],
+       "cluster_sizes": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+       ],
+       "null": -0.05,
+       "mean": -0.03438433632045346,
+       "per_session": {
+        "attacker_v3|s7": 0.0,
+        "attacker_v3|s8": -0.05808894029841838,
+        "real_a_v3|s7": -0.12150464595201527,
+        "real_a_v3|s8": -0.004971867442208122,
+        "real_a_v3|s9": -0.05798469345013757,
+        "real_a_v3|s10": 0.05580661269729603,
+        "real_a_v3|s11": 0.0,
+        "wide_v3|s7": 0.0,
+        "wide_v3|s8": -0.11790913472511022,
+        "wide_v3|s9": 0.024391691098600177,
+        "wide_v3|s10": -0.042839402624537115,
+        "wide_v3|s11": -0.08951165514891102
+       },
+       "signs_by_driver": {
+        "attacker_v3": {
+         "pos": 0,
+         "neg": 1,
+         "zero": 1
+        },
+        "real_a_v3": {
+         "pos": 1,
+         "neg": 3,
+         "zero": 1
+        },
+        "wide_v3": {
+         "pos": 1,
+         "neg": 3,
+         "zero": 1
+        }
+       },
+       "bootstrap95_descriptive": [
+        -0.06378044222753255,
+        -0.009070983051950065
+       ]
+      }
+     }
+    },
+    "C5": {
+     "p": 0.984375,
+     "iut_components": {
+      "TuRBO": {
+       "p": 0.75,
+       "T": -0.063376606370241,
+       "n_patterns": 256,
+       "clusters": [
+        "attacker_v3|r1",
+        "attacker_v3|r2",
+        "real_a_v3|r0",
+        "real_a_v3|r1",
+        "real_a_v3|r2",
+        "wide_v3|r0",
+        "wide_v3|r1",
+        "wide_v3|r2"
+       ],
+       "cluster_sums": [
+        0.0,
+        0.0,
+        -0.05344067782672823,
+        -0.0858326497420876,
+        0.03336169201958228,
+        0.042535029178992545,
+        0.0,
+        0.0
+       ],
+       "cluster_sizes": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+       ],
+       "null": 0.0,
+       "mean": -0.0052813838641867505,
+       "per_session": {
+        "attacker_v3|s7": 0.0,
+        "attacker_v3|s8": 0.0,
+        "real_a_v3|s7": -0.14163926243938363,
+        "real_a_v3|s8": 0.03336169201958228,
+        "real_a_v3|s9": -0.05344067782672823,
+        "real_a_v3|s10": 0.05580661269729603,
+        "real_a_v3|s11": 0.0,
+        "wide_v3|s7": 0.0,
+        "wide_v3|s8": 0.0,
+        "wide_v3|s9": 0.042535029178992545,
+        "wide_v3|s10": 0.0,
+        "wide_v3|s11": 0.0
+       },
+       "signs_by_driver": {
+        "attacker_v3": {
+         "pos": 0,
+         "neg": 0,
+         "zero": 2
+        },
+        "real_a_v3": {
+         "pos": 2,
+         "neg": 2,
+         "zero": 1
+        },
+        "wide_v3": {
+         "pos": 1,
+         "neg": 0,
+         "zero": 4
+        }
+       },
+       "bootstrap95_descriptive": [
+        -0.02461714806724173,
+        0.011885008769811614
+       ]
+      },
+      "CMA": {
+       "p": 0.984375,
+       "T": -0.4126120358454415,
+       "n_patterns": 256,
+       "clusters": [
+        "attacker_v3|r1",
+        "attacker_v3|r2",
+        "real_a_v3|r0",
+        "real_a_v3|r1",
+        "real_a_v3|r2",
+        "wide_v3|r0",
+        "wide_v3|r1",
+        "wide_v3|r2"
+       ],
+       "cluster_sums": [
+        0.0,
+        -0.05808894029841838,
+        -0.05798469345013757,
+        -0.06569803325471923,
+        -0.004971867442208122,
+        0.024391691098600177,
+        -0.042839402624537115,
+        -0.20742078987402124
+       ],
+       "cluster_sizes": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+       ],
+       "null": 0.0,
+       "mean": -0.03438433632045346,
+       "per_session": {
+        "attacker_v3|s7": 0.0,
+        "attacker_v3|s8": -0.05808894029841838,
+        "real_a_v3|s7": -0.12150464595201527,
+        "real_a_v3|s8": -0.004971867442208122,
+        "real_a_v3|s9": -0.05798469345013757,
+        "real_a_v3|s10": 0.05580661269729603,
+        "real_a_v3|s11": 0.0,
+        "wide_v3|s7": 0.0,
+        "wide_v3|s8": -0.11790913472511022,
+        "wide_v3|s9": 0.024391691098600177,
+        "wide_v3|s10": -0.042839402624537115,
+        "wide_v3|s11": -0.08951165514891102
+       },
+       "signs_by_driver": {
+        "attacker_v3": {
+         "pos": 0,
+         "neg": 1,
+         "zero": 1
+        },
+        "real_a_v3": {
+         "pos": 1,
+         "neg": 3,
+         "zero": 1
+        },
+        "wide_v3": {
+         "pos": 1,
+         "neg": 3,
+         "zero": 1
+        }
+       },
+       "bootstrap95_descriptive": [
+        -0.06378044222753255,
+        -0.009070983051950065
+       ]
+      }
+     }
+    },
+    "C6": {
+     "p": 0.671875,
+     "T": -0.12795847792780535,
+     "n_patterns": 256,
+     "clusters": [
+      "attacker_v3|r1",
+      "attacker_v3|r2",
+      "real_a_v3|r0",
+      "real_a_v3|r1",
+      "real_a_v3|r2",
+      "wide_v3|r0",
+      "wide_v3|r1",
+      "wide_v3|r2"
+     ],
+     "cluster_sums": [
+      0.0,
+      -0.04075259176474333,
+      0.018277507707338714,
+      -0.15899437644111458,
+      0.041835657579483154,
+      0.042535029178992545,
+      -0.0002610128066606876,
+      -0.030598691381101162
+     ],
+     "cluster_sizes": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      1,
+      2,
+      2
+     ],
+     "null": 0.0,
+     "mean": -0.010663206493983779,
+     "per_session": {
+      "attacker_v3|s7": 0.0,
+      "attacker_v3|s8": -0.04075259176474333,
+      "real_a_v3|s7": -0.14247245785054474,
+      "real_a_v3|s8": 0.041835657579483154,
+      "real_a_v3|s9": 0.018277507707338714,
+      "real_a_v3|s10": -0.01652191859056984,
+      "real_a_v3|s11": 0.0,
+      "wide_v3|s7": -0.0002610128066606876,
+      "wide_v3|s8": 0.0,
+      "wide_v3|s9": 0.042535029178992545,
+      "wide_v3|s10": 0.0,
+      "wide_v3|s11": -0.030598691381101162
+     },
+     "signs_by_driver": {
+      "attacker_v3": {
+       "pos": 0,
+       "neg": 1,
+       "zero": 1
+      },
+      "real_a_v3": {
+       "pos": 2,
+       "neg": 2,
+       "zero": 1
+      },
+      "wide_v3": {
+       "pos": 1,
+       "neg": 2,
+       "zero": 2
+      }
+     },
+     "bootstrap95_descriptive": [
+      -0.03945120432268772,
+      0.014292114154727642
+     ]
+    }
+   }
+  },
+  "g48_E_in_place_of_V4": {
+   "metric": "g48",
+   "learner": "E",
+   "n_sessions": 12,
+   "n_clusters": 8,
+   "claims": {
+    "C1": {
+     "p": 0.0625,
+     "T": 4.0,
+     "n_patterns": 256,
+     "clusters": [
+      "attacker_v3|r1",
+      "attacker_v3|r2",
+      "real_a_v3|r0",
+      "real_a_v3|r1",
+      "real_a_v3|r2",
+      "wide_v3|r0",
+      "wide_v3|r1",
+      "wide_v3|r2"
+     ],
+     "cluster_sums": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      1.0
+     ],
+     "cluster_sizes": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      1,
+      2,
+      2
+     ],
+     "null": 0.0,
+     "mean": 0.3333333333333333,
+     "per_session": {
+      "attacker_v3|s7": 1.0,
+      "attacker_v3|s8": 0.0,
+      "real_a_v3|s7": 0.0,
+      "real_a_v3|s8": 0.0,
+      "real_a_v3|s9": 0.0,
+      "real_a_v3|s10": 0.0,
+      "real_a_v3|s11": 1.0,
+      "wide_v3|s7": 0.0,
+      "wide_v3|s8": 1.0,
+      "wide_v3|s9": 1.0,
+      "wide_v3|s10": 0.0,
+      "wide_v3|s11": 0.0
+     },
+     "signs_by_driver": {
+      "attacker_v3": {
+       "pos": 1,
+       "neg": 0,
+       "zero": 1
+      },
+      "real_a_v3": {
+       "pos": 1,
+       "neg": 0,
+       "zero": 4
+      },
+      "wide_v3": {
+       "pos": 2,
+       "neg": 0,
+       "zero": 3
+      }
+     },
+     "bootstrap95_descriptive": [
+      0.08333333333333333,
+      0.6
+     ]
+    },
+    "C2": {
+     "p": 0.390625,
+     "T": 0.06257639120676117,
+     "n_patterns": 256,
+     "clusters": [
+      "attacker_v3|r1",
+      "attacker_v3|r2",
+      "real_a_v3|r0",
+      "real_a_v3|r1",
+      "real_a_v3|r2",
+      "wide_v3|r0",
+      "wide_v3|r1",
+      "wide_v3|r2"
+     ],
+     "cluster_sums": [
+      0.005751763830289747,
+      0.07840608474670319,
+      -0.14858571681220667,
+      0.013575036977329091,
+      0.06658063245994583,
+      0.042535029178992545,
+      0.0,
+      0.004313560825707441
+     ],
+     "cluster_sizes": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      1,
+      2,
+      2
+     ],
+     "null": 0.0,
+     "mean": 0.005214699267230098,
+     "per_session": {
+      "attacker_v3|s7": 0.005751763830289747,
+      "attacker_v3|s8": 0.07840608474670319,
+      "real_a_v3|s7": 0.0036148427098083857,
+      "real_a_v3|s8": 0.03807836838490175,
+      "real_a_v3|s9": -0.14858571681220667,
+      "real_a_v3|s10": 0.009960194267520706,
+      "real_a_v3|s11": 0.02850226407504408,
+      "wide_v3|s7": 0.0,
+      "wide_v3|s8": 0.004313560825707441,
+      "wide_v3|s9": 0.042535029178992545,
+      "wide_v3|s10": 0.0,
+      "wide_v3|s11": 0.0
+     },
+     "signs_by_driver": {
+      "attacker_v3": {
+       "pos": 2,
+       "neg": 0,
+       "zero": 0
+      },
+      "real_a_v3": {
+       "pos": 4,
+       "neg": 1,
+       "zero": 0
+      },
+      "wide_v3": {
+       "pos": 2,
+       "neg": 0,
+       "zero": 3
+      }
+     },
+     "bootstrap95_descriptive": [
+      -0.031246427641508232,
+      0.03174888744177906
+     ]
+    },
+    "C4": {
+     "p": 0.81640625,
+     "iut_components": {
+      "TuRBO": {
+       "p": 0.81640625,
+       "T": -0.3793245846967267,
+       "n_patterns": 256,
+       "clusters": [
+        "attacker_v3|r1",
+        "attacker_v3|r2",
+        "real_a_v3|r0",
+        "real_a_v3|r1",
+        "real_a_v3|r2",
+        "wide_v3|r0",
+        "wide_v3|r1",
+        "wide_v3|r2"
+       ],
+       "cluster_sums": [
+        0.05575176383028975,
+        0.13509340619797,
+        -0.03421244785401427,
+        -0.20999506389869682,
+        -0.20875981193911172,
+        0.08172085733626773,
+        0.008266838117171466,
+        -0.20719012648660282
+       ],
+       "cluster_sizes": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+       ],
+       "null": -0.05,
+       "mean": -0.08161038205806055,
+       "per_session": {
+        "attacker_v3|s7": 0.005751763830289747,
+        "attacker_v3|s8": 0.08509340619797001,
+        "real_a_v3|s7": -0.11060765343819412,
+        "real_a_v3|s8": -0.17120695276769027,
+        "real_a_v3|s9": -0.08421244785401427,
+        "real_a_v3|s10": -0.19938741046050268,
+        "real_a_v3|s11": -0.13755285917142146,
+        "wide_v3|s7": 0.0,
+        "wide_v3|s8": -0.14305772761403546,
+        "wide_v3|s9": 0.03172085733626773,
+        "wide_v3|s10": -0.09173316188282854,
+        "wide_v3|s11": -0.16413239887256736
+       },
+       "signs_by_driver": {
+        "attacker_v3": {
+         "pos": 2,
+         "neg": 0,
+         "zero": 0
+        },
+        "real_a_v3": {
+         "pos": 0,
+         "neg": 5,
+         "zero": 0
+        },
+        "wide_v3": {
+         "pos": 1,
+         "neg": 3,
+         "zero": 1
+        }
+       },
+       "bootstrap95_descriptive": [
+        -0.1293770364427712,
+        -0.014009833618416678
+       ]
+      },
+      "CMA": {
+       "p": 0.33203125,
+       "T": 0.16471704524204825,
+       "n_patterns": 256,
+       "clusters": [
+        "attacker_v3|r1",
+        "attacker_v3|r2",
+        "real_a_v3|r0",
+        "real_a_v3|r1",
+        "real_a_v3|r2",
+        "wide_v3|r0",
+        "wide_v3|r1",
+        "wide_v3|r2"
+       ],
+       "cluster_sums": [
+        0.05575176383028975,
+        0.15756440523879006,
+        0.0008760629897352629,
+        0.07798786647196324,
+        0.12183541194585815,
+        0.03651885432127529,
+        -0.04790772591253187,
+        -0.23790959364333164
+       ],
+       "cluster_sizes": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+       ],
+       "null": -0.05,
+       "mean": -0.03627357956316265,
+       "per_session": {
+        "attacker_v3|s7": 0.005751763830289747,
+        "attacker_v3|s8": 0.10756440523879007,
+        "real_a_v3|s7": -0.050300437462937,
+        "real_a_v3|s8": -0.006666852129185941,
+        "real_a_v3|s9": -0.04912393701026474,
+        "real_a_v3|s10": 0.028288303934900227,
+        "real_a_v3|s11": 0.02850226407504408,
+        "wide_v3|s7": -0.10506832328799476,
+        "wide_v3|s8": -0.18956356858404888,
+        "wide_v3|s9": -0.013481145678724715,
+        "wide_v3|s10": -0.042839402624537115,
+        "wide_v3|s11": -0.14834602505928274
+       },
+       "signs_by_driver": {
+        "attacker_v3": {
+         "pos": 2,
+         "neg": 0,
+         "zero": 0
+        },
+        "real_a_v3": {
+         "pos": 2,
+         "neg": 3,
+         "zero": 0
+        },
+        "wide_v3": {
+         "pos": 0,
+         "neg": 5,
+         "zero": 0
+        }
+       },
+       "bootstrap95_descriptive": [
+        -0.09033323916556177,
+        0.017016512467476572
+       ]
+      }
+     }
+    },
+    "C5": {
+     "p": 0.94921875,
+     "iut_components": {
+      "TuRBO": {
+       "p": 0.94921875,
+       "T": -0.9793245846967267,
+       "n_patterns": 256,
+       "clusters": [
+        "attacker_v3|r1",
+        "attacker_v3|r2",
+        "real_a_v3|r0",
+        "real_a_v3|r1",
+        "real_a_v3|r2",
+        "wide_v3|r0",
+        "wide_v3|r1",
+        "wide_v3|r2"
+       ],
+       "cluster_sums": [
+        0.005751763830289747,
+        0.08509340619797001,
+        -0.08421244785401427,
+        -0.3099950638986968,
+        -0.30875981193911173,
+        0.03172085733626773,
+        -0.09173316188282854,
+        -0.3071901264866028
+       ],
+       "cluster_sizes": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+       ],
+       "null": 0.0,
+       "mean": -0.08161038205806055,
+       "per_session": {
+        "attacker_v3|s7": 0.005751763830289747,
+        "attacker_v3|s8": 0.08509340619797001,
+        "real_a_v3|s7": -0.11060765343819412,
+        "real_a_v3|s8": -0.17120695276769027,
+        "real_a_v3|s9": -0.08421244785401427,
+        "real_a_v3|s10": -0.19938741046050268,
+        "real_a_v3|s11": -0.13755285917142146,
+        "wide_v3|s7": 0.0,
+        "wide_v3|s8": -0.14305772761403546,
+        "wide_v3|s9": 0.03172085733626773,
+        "wide_v3|s10": -0.09173316188282854,
+        "wide_v3|s11": -0.16413239887256736
+       },
+       "signs_by_driver": {
+        "attacker_v3": {
+         "pos": 2,
+         "neg": 0,
+         "zero": 0
+        },
+        "real_a_v3": {
+         "pos": 0,
+         "neg": 5,
+         "zero": 0
+        },
+        "wide_v3": {
+         "pos": 1,
+         "neg": 3,
+         "zero": 1
+        }
+       },
+       "bootstrap95_descriptive": [
+        -0.1293770364427712,
+        -0.014009833618416678
+       ]
+      },
+      "CMA": {
+       "p": 0.8515625,
+       "T": -0.43528295475795176,
+       "n_patterns": 256,
+       "clusters": [
+        "attacker_v3|r1",
+        "attacker_v3|r2",
+        "real_a_v3|r0",
+        "real_a_v3|r1",
+        "real_a_v3|r2",
+        "wide_v3|r0",
+        "wide_v3|r1",
+        "wide_v3|r2"
+       ],
+       "cluster_sums": [
+        0.005751763830289747,
+        0.10756440523879007,
+        -0.04912393701026474,
+        -0.02201213352803677,
+        0.02183541194585814,
+        -0.013481145678724715,
+        -0.14790772591253187,
+        -0.3379095936433316
+       ],
+       "cluster_sizes": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2
+       ],
+       "null": 0.0,
+       "mean": -0.03627357956316265,
+       "per_session": {
+        "attacker_v3|s7": 0.005751763830289747,
+        "attacker_v3|s8": 0.10756440523879007,
+        "real_a_v3|s7": -0.050300437462937,
+        "real_a_v3|s8": -0.006666852129185941,
+        "real_a_v3|s9": -0.04912393701026474,
+        "real_a_v3|s10": 0.028288303934900227,
+        "real_a_v3|s11": 0.02850226407504408,
+        "wide_v3|s7": -0.10506832328799476,
+        "wide_v3|s8": -0.18956356858404888,
+        "wide_v3|s9": -0.013481145678724715,
+        "wide_v3|s10": -0.042839402624537115,
+        "wide_v3|s11": -0.14834602505928274
+       },
+       "signs_by_driver": {
+        "attacker_v3": {
+         "pos": 2,
+         "neg": 0,
+         "zero": 0
+        },
+        "real_a_v3": {
+         "pos": 2,
+         "neg": 3,
+         "zero": 0
+        },
+        "wide_v3": {
+         "pos": 0,
+         "neg": 5,
+         "zero": 0
+        }
+       },
+       "bootstrap95_descriptive": [
+        -0.09033323916556177,
+        0.017016512467476572
+       ]
+      }
+     }
+    }
+   }
+  },
+  "V4_minus_R_g48": {
+   "p": 0.74609375,
+   "T": -0.13271229748823998,
+   "n_patterns": 256,
+   "clusters": [
+    "attacker_v3|r1",
+    "attacker_v3|r2",
+    "real_a_v3|r0",
+    "real_a_v3|r1",
+    "real_a_v3|r2",
+    "wide_v3|r0",
+    "wide_v3|r1",
+    "wide_v3|r2"
+   ],
+   "cluster_sums": [
+    -0.001698673578744092,
+    0.023297987797235464,
+    0.09085845303461326,
+    0.05306649994005852,
+    -0.10413906705981901,
+    -0.10122336364284479,
+    -0.029938662739979804,
+    -0.06293547123875953
+   ],
+   "cluster_sizes": [
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    2,
+    2
+   ],
+   "null": 0.0,
+   "mean": -0.01105935812402,
+   "per_session": {
+    "attacker_v3|s7": -0.001698673578744092,
+    "attacker_v3|s8": 0.023297987797235464,
+    "real_a_v3|s7": -0.03182519775131709,
+    "real_a_v3|s8": -0.14650462878385895,
+    "real_a_v3|s9": 0.09085845303461326,
+    "real_a_v3|s10": 0.08489169769137561,
+    "real_a_v3|s11": 0.042365561724039935,
+    "wide_v3|s7": -0.029938662739979804,
+    "wide_v3|s8": 0.0,
+    "wide_v3|s9": -0.10122336364284479,
+    "wide_v3|s10": 0.0,
+    "wide_v3|s11": -0.06293547123875953
+   },
+   "signs_by_driver": {
+    "attacker_v3": {
+     "pos": 1,
+     "neg": 1,
+     "zero": 0
+    },
+    "real_a_v3": {
+     "pos": 3,
+     "neg": 2,
+     "zero": 0
+    },
+    "wide_v3": {
+     "pos": 0,
+     "neg": 3,
+     "zero": 2
+    }
+   },
+   "bootstrap95_descriptive": [
+    -0.0401666400971313,
+    0.02160791468795651
+   ]
+  }
+ }
+}

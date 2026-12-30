@@ -1,0 +1,21 @@
+# Fetched and built by scripts/fetch_deps.sh
+cross_driver/external/
+cross_driver/driver_d/.venv
+cross_driver/driver_d/data/
+.venv/
+__pycache__/
+*.pyc
+
+# Assetto Corsa files are never part of this repository: the car data, the replica built from it, game content
+/data/
+[Ff]1[Mm][Oo][Dd][Ee][Ll][Ll]/
+*.[Ii][Nn][Ii]
+*.[Ll][Uu][Tt]
+*.[Aa][Cc][Dd]
+*.[Kk][Nn]5
+*.dds
+**/replica*.json
+
+# Outputs of paper/figures.py and of new runs
+paper/figures/
+.DS_Store

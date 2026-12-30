@@ -1,0 +1,34 @@
+{
+ "what": "B1 adapter (Attacker s9-s11 from the PC) and the 12-session sensitivity analysis: runs/v3/b1_adapter/SPEC_B1.md",
+ "approval": "Ibrahim, 24 Dec 2026 20:25:36 EET (transcript stamp 18:25:36Z)",
+ "frozen_at": "2026-12-24T20:53:36+02:00",
+ "before_outcomes": "No Real-A or Wide stage-2 search (sessions 7-11) exists on the PC or the Mac at the freeze (checked 20:53, just before the freeze: only sessions 0 and 1).",
+ "adapter_files": {
+  "stage2_pc_adapter.py": "ee87b18125333a19cb2e51f757f166b6b41820e552982b0b0333b915f6eef624",
+  "test_stage2_pc_adapter.py": "a8ddf778bd503e931ce6ef101db4b4c5e516c90cc03c7db9f9c5d47f810010ef",
+  "SPEC_B1.md": "f97f040d89012f40829b6391f11611b3b8a8081a7f8d4812081dc633c42ebd5e"
+ },
+ "frozen_files": {
+  "scripts/stage2_analysis.py": "97d0d7a3087a4e3a2691515db2d4cd88b89936ccc285989aa30eb5eb4276622a",
+  "scripts/stage2_complete.py": "0e2f989b34f54516e83c8183fe1bbde2af0ee8f5888aa5512823db9eaa1cd81a",
+  "scripts/stage2_turbo_t.py": "275aeac9d95ce9483b62d5dca5ee7b739c4f1bf3b38c76399342a55f51eb70e8",
+  "dcsrl/stage2_stats.py": "c5a4123274ce21d4a161624f6114a9892728e61f652be05df5d2162c484f7077",
+  "dcsrl/history_start.py": "1fbfa58cd16a68ce87b4ca1eb25f2ad0ee682bd62dc185036f0f9b1b1f0156eb",
+  "dcsrl/relabel.py": "4a24423dff9c6b389a1baad307c980cd274281e319d4419fba96ccd42cbebbcc"
+ },
+ "frozen_files_equal_bf1486c7": {
+  "scripts/stage2_analysis.py": true,
+  "scripts/stage2_complete.py": true,
+  "scripts/stage2_turbo_t.py": true,
+  "dcsrl/stage2_stats.py": true,
+  "dcsrl/history_start.py": true,
+  "dcsrl/relabel.py": true
+ },
+ "recorded_not_checked": {
+  "pc_mirror_copy.py": "959107ee9f121bdef4e65079b3098facc6687a3190a4b5683382758c5f12fb2a",
+  "copy_loop.zsh": "593c83553bfa8bf28a711de46fbbe830ddbc548ffef78c21ffe5a71551e33d2d"
+ },
+ "git_head": "bf1486c704aa52bad7ce23cf82ada6f87482956d",
+ "prereg_blob": "0dfc89fc22bf4ad0bb9fc7fd81d4c2786a1f6e19",
+ "tests_at_freeze": "27 synthetic passed, 3 real-data passed (B1_REAL=1), 24 Dec 20:52"
+}

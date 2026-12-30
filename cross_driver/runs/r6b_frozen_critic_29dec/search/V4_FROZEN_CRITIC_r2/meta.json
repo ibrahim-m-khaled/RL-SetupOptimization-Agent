@@ -1,0 +1,85 @@
+{
+ "variant": "V4_FROZEN_CRITIC",
+ "driver": "r6b_v3",
+ "base": "/Users/ibrahimkhaled/Documents/RL-SetupOptimization-Agent/runs/mac/D2/monza_ac_v3_jad/frozen/r6b_v3_3400k_run/checkpoints/r6b_v3_3400k.zip",
+ "driver_identity": {
+  "driver": "r6b_v3",
+  "base_sha256": "4426b3d3d1917820299fac838ffe708a989bd76aa10f78dd0a224aa220f53d4e",
+  "run_config_sha256": "e223cd22de18eff9736e1f2d433b7ffb5bf4c216812505a23eb1b2b96bd5fb74",
+  "protocol": "r6b-clean",
+  "car": "ac_sf70h_v3 (rlsetup.ac replica, run monza_ac_v3_jad)",
+  "n_starts": 8,
+  "min_clean": 7
+ },
+ "device": "cpu",
+ "budget": 48,
+ "critic": {
+  "trained_on": [
+   "attacker_v3",
+   "real_a_v3",
+   "wide_v3"
+  ],
+  "data_hash": "7cfcafc08ad8a2f6",
+  "n_setups": {
+   "attacker_v3": 1712,
+   "real_a_v3": 1712,
+   "wide_v3": 1712
+  },
+  "n_drivable": {
+   "attacker_v3": 1541,
+   "real_a_v3": 1596,
+   "wide_v3": 842
+  },
+  "inputs": "knobs only",
+  "label_rule_source_drivers": "clean7",
+  "fixed_during_search": true,
+  "history": null,
+  "start_batch_finetune": "before actor pre-training and the first pick",
+  "variant_of": "critic_ppo_history_obj_rank",
+  "config_diff_vs_V4": {
+   "history": [
+    true,
+    false
+   ]
+  },
+  "variant": "V4_FROZEN_CRITIC",
+  "critic_refits": "once, on the start batch, before pre-training and the first pick; none after"
+ },
+ "config": {
+  "max_clicks": 2,
+  "hidden": 32,
+  "init_std": 1.0,
+  "std_bounds": [
+   0.25,
+   1.0
+  ],
+  "lr": 0.03,
+  "ppo_epochs": 10,
+  "ppo_clip": 0.2,
+  "crash_reward": -1.0,
+  "adv_scale_min": 0.05,
+  "batch": 8,
+  "max_draws": 4000,
+  "reset_on_new_anchor": false,
+  "mean_penalty": 0.2,
+  "pretrain": true,
+  "pretrain_steps": 400,
+  "pretrain_anchors": 32,
+  "pretrain_samples": 8,
+  "pretrain_lr": 0.003,
+  "n_cand": 256,
+  "critic_online": true,
+  "history": false,
+  "critic_steps": 300,
+  "critic_lr": 0.003,
+  "gain_scale": 0.5,
+  "rotate_k": 0,
+  "max_kl": 0.5,
+  "objective": "anchor",
+  "actor_update": "rank",
+  "n_update": 256,
+  "std_param": "fixed"
+ },
+ "seed": 7000,
+ "script": "runs/r6b_frozen_critic_29dec/scripts/fc_campaign.py"
+}

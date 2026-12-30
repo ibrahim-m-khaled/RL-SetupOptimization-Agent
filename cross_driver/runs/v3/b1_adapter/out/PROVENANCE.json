@@ -1,0 +1,35 @@
+{
+ "time": "2026-12-26T20:59:52+02:00",
+ "git": {
+  "head": "bf1486c704aa52bad7ce23cf82ada6f87482956d",
+  "dirty_code": true
+ },
+ "adapter_files": {
+  "stage2_pc_adapter.py": "ee87b18125333a19cb2e51f757f166b6b41820e552982b0b0333b915f6eef624",
+  "test_stage2_pc_adapter.py": "a8ddf778bd503e931ce6ef101db4b4c5e516c90cc03c7db9f9c5d47f810010ef",
+  "SPEC_B1.md": "f97f040d89012f40829b6391f11611b3b8a8081a7f8d4812081dc633c42ebd5e"
+ },
+ "frozen_files": {
+  "scripts/stage2_analysis.py": "97d0d7a3087a4e3a2691515db2d4cd88b89936ccc285989aa30eb5eb4276622a",
+  "scripts/stage2_complete.py": "0e2f989b34f54516e83c8183fe1bbde2af0ee8f5888aa5512823db9eaa1cd81a",
+  "scripts/stage2_turbo_t.py": "275aeac9d95ce9483b62d5dca5ee7b739c4f1bf3b38c76399342a55f51eb70e8",
+  "dcsrl/stage2_stats.py": "c5a4123274ce21d4a161624f6114a9892728e61f652be05df5d2162c484f7077",
+  "dcsrl/history_start.py": "1fbfa58cd16a68ce87b4ca1eb25f2ad0ee682bd62dc185036f0f9b1b1f0156eb",
+  "dcsrl/relabel.py": "4a24423dff9c6b389a1baad307c980cd274281e319d4419fba96ccd42cbebbcc"
+ },
+ "manifest_sha256": "ee75ec01ec9e7c9de942667e5f45260d21ad7a6173bcc77618ac006a680fac34",
+ "outputs": {
+  "full15/v3/stage2_analysis.json": "3199d2e8b2c08e3f87706bd032deff692a653a3cd77ce481f1bc5fdc59f92f6a",
+  "full15/v3/stage2_analysis.md": "66177e43575df6fcee4cb737842e4b3f875301eb94f33c5644fa973406edb9ad",
+  "full15/v3/stage2_turbo_t_secondary.json": "8f4141c12eff81449f472c0ff84d9869cf9b6228957811e2e66791df9350ac99",
+  "full15/v3/stage2_turbo_t_secondary.md": "d56e5464b83724c5687878f9f9953c99880aacdd2785d343e26a4b6fead2491f",
+  "sens12/stage2_analysis_sens12.json": "4bfcd4fc7a46347254421f179f239a3819ee73ba98abb7f81ec9887ce84d04a9",
+  "sens12/stage2_analysis_sens12.md": "e361f5ff9966e26bbe689eb19cbbdb8b6bb2ceaab0128736c67a0bb9690878b5",
+  "sens12/stage2_turbo_t_sens12.json": "7c3e56f61586d2f8d56ddc175f0a41fdf246b21e243846e301b1e3a7ccec66da",
+  "sens12/stage2_turbo_t_sens12.md": "e756bc41e0a31893329a55c9032d68d02d842abda3c32911824175537168090e"
+ },
+ "n_sessions": {
+  "primary": 15,
+  "sensitivity": 12
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "R": {
+  "name": "R13",
+  "digest": "f023384fe2e8c239",
+  "setup": {
+   "spring_front_kNpm": 40.0,
+   "spring_rear_kNpm": 45.0,
+   "arb_front_Npm": 72000.0,
+   "arb_rear_Npm": 11000.0,
+   "rod_front_u": 240.0,
+   "rod_rear_u": -50.0,
+   "wing_front_deg": 15.0,
+   "wing_rear_deg": 15.0,
+   "brake_bias_front_pct": 52.0,
+   "camber_front_u": -2.0,
+   "camber_rear_u": 0.0,
+   "toe_front_u": 49.0,
+   "toe_rear_u": 4.0,
+   "heave_spring_front_kNpm": 160.0,
+   "heave_spring_rear_kNpm": 140.0
+  },
+  "selection_gain": 0.6313585275243909,
+  "stem": "dcsrl_255_real_a_v3_h2h_RL13_f023384f"
+ },
+ "B": {
+  "name": "B11",
+  "digest": "d52169778ae053fd",
+  "setup": {
+   "spring_front_kNpm": 50.0,
+   "spring_rear_kNpm": 40.0,
+   "arb_front_Npm": 40000.0,
+   "arb_rear_Npm": 15000.0,
+   "rod_front_u": 280.0,
+   "rod_rear_u": 0.0,
+   "wing_front_deg": 14.0,
+   "wing_rear_deg": 15.0,
+   "brake_bias_front_pct": 54.0,
+   "camber_front_u": -3.0,
+   "camber_rear_u": 0.0,
+   "toe_front_u": 38.0,
+   "toe_rear_u": -24.0,
+   "heave_spring_front_kNpm": 120.0,
+   "heave_spring_rear_kNpm": 130.0
+  },
+  "selection_gain": 0.5111596604527714,
+  "stem": "dcsrl_263_real_a_v3_h2h_TT11_d5216977"
+ }
+}

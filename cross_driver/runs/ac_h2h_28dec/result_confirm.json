@@ -1,0 +1,41 @@
+{
+ "RL (V4) winner against the default": {
+  "pick": "R13",
+  "gain_when_selected": 0.631,
+  "faster_than_todays_default_by": {
+   "mean": 0.511,
+   "half95": 0.247,
+   "n": 8
+  },
+  "against_the_old_default_reference": 0.49,
+  "clean": 8,
+  "failed": 0,
+  "lost": 1,
+  "drivable": true
+ },
+ "TuRBO-T winner against the default": {
+  "pick": "B11",
+  "gain_when_selected": 0.511,
+  "faster_than_todays_default_by": {
+   "mean": 0.461,
+   "half95": 0.242,
+   "n": 9
+  },
+  "against_the_old_default_reference": 0.399,
+  "clean": 9,
+  "failed": 0,
+  "lost": 0,
+  "drivable": true
+ },
+ "RL winner faster than TuRBO-T winner by": {
+  "mean": 0.072,
+  "half95": 0.202,
+  "n": 8
+ },
+ "default today against its old reference": {
+  "gain": -0.063,
+  "clean": 9,
+  "failed": 0,
+  "lost": 0
+ }
+}

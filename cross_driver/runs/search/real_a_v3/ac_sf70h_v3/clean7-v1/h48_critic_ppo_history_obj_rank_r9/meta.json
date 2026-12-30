@@ -1,0 +1,36 @@
+{
+ "variant": "critic_ppo_history_obj_rank",
+ "driver": "real_a_v3",
+ "base": "external\\style-rl\\agents\\monza_v3\\real_a\\weights\\real_a_v3_base_1550k.zip",
+ "driver_identity": {
+  "driver": "real_a_v3",
+  "driver_config_sha256": "65cd353fbd3a80dfb981fec0bf42d605ead8f767ffe228e5a7c33effa767cf68",
+  "base_sha256": "23512dcabf4d3e84964e03b67ee09f01ccae52edc75dc10b1f5839ee96455f73",
+  "car": "ac_sf70h_v3",
+  "car_config_sha256": "0d40335bab8c53e134ba8582166303f40982dc77bccc8867c2b0e969a353f652"
+ },
+ "device": "cpu",
+ "critic": {
+  "trained_on": [
+   "attacker_v3",
+   "wide_v3"
+  ],
+  "data_hash": "01d76ba23690ffdb",
+  "n_setups": {
+   "attacker_v3": 1712,
+   "wide_v3": 1712
+  },
+  "inputs": "knobs only",
+  "fixed_during_search": false,
+  "history": {
+   "runs": [
+    "policy_random_r0"
+   ],
+   "session": 9,
+   "local": false,
+   "default_s": 87.45924638347442,
+   "n_setups": 48,
+   "n_drivable": 46
+  }
+ }
+}

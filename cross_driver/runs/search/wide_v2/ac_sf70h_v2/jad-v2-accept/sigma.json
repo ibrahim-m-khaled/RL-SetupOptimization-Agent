@@ -1,0 +1,35 @@
+{
+ "base": "/Users/ibrahimkhaled/Documents/driver-conditioned-setup-rl/external/style-rl/agents/wide_monza_v2/wide_v2_225k.zip",
+ "device": "cpu",
+ "driver_identity": {
+  "base_sha256": "83c21f7269fc3882af2458ff57d66f5638600d537ffb2ba61d369a13f3ec5456",
+  "car": "ac_sf70h_v2",
+  "car_config_sha256": "ac43a926fcaf6c1305000f9ab7b5017296915b8b9ef79d117e04255ae19b2c06",
+  "driver": "wide_v2",
+  "driver_config_sha256": "a36a894236fe632cabdc0d3803f779ede3fe5c7bb731b3cc2e99ac5b082863d1"
+ },
+ "k": 1,
+ "labels": [
+  92.20841361819298,
+  92.20841361819298,
+  92.20841361819298,
+  92.20841361819298,
+  92.20841361819298
+ ],
+ "mean_s": 92.20841361819298,
+ "reasons": [
+  "7/8 clean and still the driver (out of style: 4: nearest style is 'attacker', expected 'wide')",
+  "7/8 clean and still the driver (out of style: 4: nearest style is 'attacker', expected 'wide')",
+  "7/8 clean and still the driver (out of style: 4: nearest style is 'attacker', expected 'wide')",
+  "7/8 clean and still the driver (out of style: 4: nearest style is 'attacker', expected 'wide')",
+  "7/8 clean and still the driver (out of style: 4: nearest style is 'attacker', expected 'wide')"
+ ],
+ "seeds": [
+  800,
+  801,
+  802,
+  803,
+  804
+ ],
+ "sigma_seed_s": 0.0
+}

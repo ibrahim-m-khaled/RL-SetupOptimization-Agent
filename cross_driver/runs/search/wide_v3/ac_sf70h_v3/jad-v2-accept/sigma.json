@@ -1,0 +1,35 @@
+{
+ "base": "external\\style-rl\\agents\\monza_v3\\wide\\weights\\wide_v3_base_700k.zip",
+ "device": "cpu",
+ "driver_identity": {
+  "base_sha256": "7e84d45a8a2b49608076ba891c5c743fe4ca12bab12d778adbb092a309c2830a",
+  "car": "ac_sf70h_v3",
+  "car_config_sha256": "0d40335bab8c53e134ba8582166303f40982dc77bccc8867c2b0e969a353f652",
+  "driver": "wide_v3",
+  "driver_config_sha256": "fb6fc4e87e34ff29311e1d395c9bbb90bcd4853c96252744b8b208647050d821"
+ },
+ "k": 1,
+ "labels": [
+  90.98571273721214,
+  90.98571273721214,
+  90.98571273721214,
+  90.98571273721214,
+  90.98571273721214
+ ],
+ "mean_s": 90.98571273721214,
+ "reasons": [
+  "8/8 clean and still the driver",
+  "8/8 clean and still the driver",
+  "8/8 clean and still the driver",
+  "8/8 clean and still the driver",
+  "8/8 clean and still the driver"
+ ],
+ "seeds": [
+  800,
+  801,
+  802,
+  803,
+  804
+ ],
+ "sigma_seed_s": 0.0
+}

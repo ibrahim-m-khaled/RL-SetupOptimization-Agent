@@ -1,0 +1,146 @@
+{
+ "protocol": "r6b-clean",
+ "run": "/Users/ibrahimkhaled/Documents/RL-SetupOptimization-Agent/runs/mac/D2/monza_ac_v3_jad/seed0",
+ "checkpoint": "/Users/ibrahimkhaled/Documents/RL-SetupOptimization-Agent/runs/mac/D2/monza_ac_v3_jad/frozen/r6b_v3_3400k_run/checkpoints/r6b_v3_3400k.zip",
+ "checkpoint_sha256": "4426b3d3d1917820299fac838ffe708a989bd76aa10f78dd0a224aa220f53d4e",
+ "run_config_sha256": "e223cd22de18eff9736e1f2d433b7ffb5bf4c216812505a23eb1b2b96bd5fb74",
+ "setup": {
+  "spring_front_kNpm": 40.0,
+  "spring_rear_kNpm": 30.0,
+  "arb_front_Npm": 66000.0,
+  "arb_rear_Npm": 11000.0,
+  "rod_front_u": 240.0,
+  "rod_rear_u": -200.0,
+  "wing_front_deg": 14.0,
+  "wing_rear_deg": 12.0,
+  "brake_bias_front_pct": 54.0,
+  "camber_front_u": -3.0,
+  "camber_rear_u": -2.0,
+  "toe_front_u": 48.0,
+  "toe_rear_u": 5.0,
+  "heave_spring_front_kNpm": 120.0,
+  "heave_spring_rear_kNpm": 130.0
+ },
+ "setup_digest": "c69407ca0ba0ca41",
+ "n_starts": 8,
+ "min_clean": 7,
+ "label_s": 86.31414105438188,
+ "standard": {
+  "clean": true,
+  "lap_times_s": [
+   87.80135318518954,
+   86.21439057449705
+  ],
+  "lap2_s": 86.21439057449705,
+  "end": "lap_complete",
+  "truncation": null,
+  "start_s": null
+ },
+ "starts": [
+  {
+   "clean": true,
+   "lap_times_s": [
+    86.4329249324627,
+    86.21999999999997
+   ],
+   "lap2_s": 86.21999999999997,
+   "end": "lap_complete",
+   "truncation": null,
+   "start_s": 360.05358010459474
+  },
+  {
+   "clean": true,
+   "lap_times_s": [
+    86.2521958370941,
+    86.15414473340539
+   ],
+   "lap2_s": 86.15414473340539,
+   "end": "lap_complete",
+   "truncation": null,
+   "start_s": 1080.1607403137841
+  },
+  {
+   "clean": true,
+   "lap_times_s": [
+    86.40975533130398,
+    86.46780503813287
+   ],
+   "lap2_s": 86.46780503813287,
+   "end": "lap_complete",
+   "truncation": null,
+   "start_s": 1800.2679005229738
+  },
+  {
+   "clean": true,
+   "lap_times_s": [
+    86.2907290398422,
+    86.25975622675034
+   ],
+   "lap2_s": 86.25975622675034,
+   "end": "lap_complete",
+   "truncation": null,
+   "start_s": 2520.375060732163
+  },
+  {
+   "clean": true,
+   "lap_times_s": [
+    86.38707395685884,
+    86.18438938223977
+   ],
+   "lap2_s": 86.18438938223977,
+   "end": "lap_complete",
+   "truncation": null,
+   "start_s": 3240.482220941353
+  },
+  {
+   "clean": true,
+   "lap_times_s": [
+    86.13414442696067,
+    86.35482814009414
+   ],
+   "lap2_s": 86.35482814009414,
+   "end": "lap_complete",
+   "truncation": null,
+   "start_s": 3960.589381150542
+  },
+  {
+   "clean": true,
+   "lap_times_s": [
+    86.21390295787731,
+    86.37219287569235
+   ],
+   "lap2_s": 86.37219287569235,
+   "end": "lap_complete",
+   "truncation": null,
+   "start_s": 4680.696541359732
+  },
+  {
+   "clean": true,
+   "lap_times_s": [
+    87.00623259668546,
+    86.5000120387402
+   ],
+   "lap2_s": 86.5000120387402,
+   "end": "lap_complete",
+   "truncation": null,
+   "start_s": 5400.8037015689215
+  }
+ ],
+ "starts_clean": 8,
+ "standard_gate": true,
+ "reason": "8/8 clean",
+ "wall_s": 1149.6,
+ "job_identity": {
+  "driver": "r6b_v3",
+  "base_sha256": "4426b3d3d1917820299fac838ffe708a989bd76aa10f78dd0a224aa220f53d4e",
+  "run_config_sha256": "e223cd22de18eff9736e1f2d433b7ffb5bf4c216812505a23eb1b2b96bd5fb74",
+  "protocol": "r6b-clean",
+  "car": "ac_sf70h_v3 (rlsetup.ac replica, run monza_ac_v3_jad)",
+  "n_starts": 8,
+  "min_clean": 7,
+  "setup_digest": "c69407ca0ba0ca41",
+  "seed": 7040
+ },
+ "driver": "r6b_v3",
+ "seed": 7040
+}

@@ -1,0 +1,35 @@
+{
+ "base": "C:\\Users\\imk14\\Documents\\driver-conditioned-setup-rl\\external\\style-rl\\agents\\real_a_monza_v2\\real_a_v2_275k.zip",
+ "device": "cpu",
+ "driver_identity": {
+  "base_sha256": "ba9dea7894e127e3c4022cc235c88f7492204af19f1d6bb295ce86c16d2e30cf",
+  "car": "ac_sf70h_v2",
+  "car_config_sha256": "ac43a926fcaf6c1305000f9ab7b5017296915b8b9ef79d117e04255ae19b2c06",
+  "driver": "real_a_v2",
+  "driver_config_sha256": "68ee54e2dfc78aee85c9295b2f0dd82815f29897fb4eef1dd86a19bc36306e00"
+ },
+ "k": 1,
+ "labels": [
+  90.50485492869169,
+  90.50485492869169,
+  90.50485492869169,
+  90.50485492869169,
+  90.50485492869169
+ ],
+ "mean_s": 90.50485492869169,
+ "reasons": [
+  "8/8 clean and still the driver",
+  "8/8 clean and still the driver",
+  "8/8 clean and still the driver",
+  "8/8 clean and still the driver",
+  "8/8 clean and still the driver"
+ ],
+ "seeds": [
+  800,
+  801,
+  802,
+  803,
+  804
+ ],
+ "sigma_seed_s": 0.0
+}

@@ -1,0 +1,132 @@
+{
+ "label_rule": "clean7",
+ "car": "configs/car_v3.json",
+ "drivers": {
+  "attacker_v3": {
+   "rows": 1712,
+   "distinct_setups": 1712,
+   "drivable": 1541,
+   "default_s": 89.02841947341719,
+   "hash_this_driver": "1ad74817c69fb9a0",
+   "fields": [
+    "X",
+    "S",
+    "drivable",
+    "gain",
+    "keys",
+    "runs",
+    "default_s",
+    "setups"
+   ],
+   "label_source": {
+    "policy_random_r0": 200,
+    "policy_random_r1": 192,
+    "policy_random_r2": 192,
+    "policy_reg_r0": 184,
+    "policy_reg_r1": 184,
+    "policy_reg_r2": 184,
+    "turbo_restart_r0": 192,
+    "turbo_restart_r1": 192,
+    "turbo_restart_r2": 192
+   }
+  },
+  "real_a_v3": {
+   "rows": 1712,
+   "distinct_setups": 1712,
+   "drivable": 1596,
+   "default_s": 87.45924638347442,
+   "hash_this_driver": "1650e20a5d5bfb2c",
+   "fields": [
+    "X",
+    "S",
+    "drivable",
+    "gain",
+    "keys",
+    "runs",
+    "default_s",
+    "setups"
+   ],
+   "label_source": {
+    "policy_random_r0": 200,
+    "policy_random_r1": 192,
+    "policy_random_r2": 192,
+    "policy_reg_r0": 184,
+    "policy_reg_r1": 184,
+    "policy_reg_r2": 184,
+    "turbo_restart_r0": 192,
+    "turbo_restart_r1": 192,
+    "turbo_restart_r2": 192
+   }
+  },
+  "wide_v3": {
+   "rows": 1712,
+   "distinct_setups": 1712,
+   "drivable": 842,
+   "default_s": 90.98571273721214,
+   "hash_this_driver": "43108627e9da0cd7",
+   "fields": [
+    "X",
+    "S",
+    "drivable",
+    "gain",
+    "keys",
+    "runs",
+    "default_s",
+    "setups"
+   ],
+   "label_source": {
+    "policy_random_r0": 200,
+    "policy_random_r1": 192,
+    "policy_random_r2": 192,
+    "policy_reg_r0": 184,
+    "policy_reg_r1": 184,
+    "policy_reg_r2": 184,
+    "turbo_restart_r0": 192,
+    "turbo_restart_r1": 192,
+    "turbo_restart_r2": 192
+   }
+  }
+ },
+ "hash_attacker_wide": "01d76ba23690ffdb",
+ "hash_all_three": "7cfcafc08ad8a2f6",
+ "r6b_runs_hash_for_comparison": [
+  "7cfcafc08ad8a2f6",
+  {
+   "attacker_v3": 1712,
+   "real_a_v3": 1712,
+   "wide_v3": 1712
+  },
+  {
+   "attacker_v3": 1541,
+   "real_a_v3": 1596,
+   "wide_v3": 842
+  }
+ ],
+ "ac_default_reference_s": {
+  "standard": 88.278,
+  "alt0": 88.578,
+  "alt1": 88.481,
+  "alt2": 88.565,
+  "alt3": 88.497,
+  "alt4": 88.552,
+  "alt5": 88.319,
+  "alt6": 88.534,
+  "alt7": 88.611
+ },
+ "ac_default_drives_per_start": {
+  "standard": 3,
+  "alt0": 3,
+  "alt1": 2,
+  "alt2": 2,
+  "alt3": 3,
+  "alt4": 3,
+  "alt5": 3,
+  "alt6": 3,
+  "alt7": 2
+ },
+ "ac_default_drives": [
+  "dcsrl_00_default",
+  "dcsrl_00_default_26dec",
+  "dcsrl_00_default_health_27dec_0111"
+ ]
+}

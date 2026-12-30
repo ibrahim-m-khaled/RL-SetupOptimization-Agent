@@ -1,0 +1,35 @@
+{
+ "base": "C:\\Users\\imk14\\Documents\\driver-conditioned-setup-rl\\external\\style-rl\\agents\\attacker_monza_v2\\attacker_v2_250k.zip",
+ "device": "cpu",
+ "driver_identity": {
+  "base_sha256": "27a7630f16adcfbe491bc081f8c830f206979172d81f55251d5581a59abe372d",
+  "car": "ac_sf70h_v2",
+  "car_config_sha256": "ac43a926fcaf6c1305000f9ab7b5017296915b8b9ef79d117e04255ae19b2c06",
+  "driver": "attacker_v2",
+  "driver_config_sha256": "dacf3f48cf7a9366efe6331e3abbdf18fd49de64db8fdb9f73219308c7bfe467"
+ },
+ "k": 1,
+ "labels": [
+  90.63215673876843,
+  90.63215673876843,
+  90.63215673876843,
+  90.63215673876843,
+  90.63215673876843
+ ],
+ "mean_s": 90.63215673876843,
+ "reasons": [
+  "8/8 clean and still the driver",
+  "8/8 clean and still the driver",
+  "8/8 clean and still the driver",
+  "8/8 clean and still the driver",
+  "8/8 clean and still the driver"
+ ],
+ "seeds": [
+  800,
+  801,
+  802,
+  803,
+  804
+ ],
+ "sigma_seed_s": 0.0
+}

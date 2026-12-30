@@ -1,0 +1,10 @@
+[project]
+name = "rlsetup"
+version = "0.1.0"
+description = "Cross-driver transfer in reinforcement learning for race car setup optimization"
+requires-python = ">=3.12"
+# StagedSAC (rlsetup/driving/agent.py) relies on SB3 2.9.0 SAC.train() internals (D2 spec §0).
+dependencies = [
+    "stable-baselines3==2.9.0",
+    "sb3-contrib==2.9.0",
+]

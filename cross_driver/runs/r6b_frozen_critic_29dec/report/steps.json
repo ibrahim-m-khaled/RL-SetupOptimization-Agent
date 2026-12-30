@@ -1,0 +1,100 @@
+{
+ "TuRBO-T": {
+  "n": 320,
+  "drivable_pct": 39.375,
+  "beat_best_before_batch": 41,
+  "beat_by_rear_wing": {
+   "14": 2,
+   "15": 29,
+   "16": 10
+  },
+  "rear_wing_mean": 15.025,
+  "rear_wing_ge15_pct": 78.4375,
+  "settings_changed": 10.459375,
+  "settings_moved_over_2_clicks_pct": 27.833333333333332,
+  "step_pct_of_range_rms": 11.287934697765518
+ },
+ "TuRBO": {
+  "n": 320,
+  "drivable_pct": 35.9375,
+  "beat_best_before_batch": 39,
+  "beat_by_rear_wing": {
+   "10": 1,
+   "11": 1,
+   "12": 5,
+   "13": 11,
+   "14": 4,
+   "15": 6,
+   "16": 10,
+   "17": 1
+  },
+  "rear_wing_mean": 14.5125,
+  "rear_wing_ge15_pct": 52.81249999999999,
+  "settings_changed": 8.95625,
+  "settings_moved_over_2_clicks_pct": 21.604166666666664,
+  "step_pct_of_range_rms": 9.053974371978269
+ },
+ "CMA-ES": {
+  "n": 320,
+  "drivable_pct": 59.68750000000001,
+  "beat_best_before_batch": 18,
+  "beat_by_rear_wing": {
+   "13": 2,
+   "14": 6,
+   "15": 6,
+   "16": 4
+  },
+  "rear_wing_mean": 14.91875,
+  "rear_wing_ge15_pct": 60.3125,
+  "settings_changed": 9.703125,
+  "settings_moved_over_2_clicks_pct": 4.041666666666666,
+  "step_pct_of_range_rms": 10.39442810129672
+ },
+ "RL without transfer": {
+  "n": 320,
+  "drivable_pct": 42.1875,
+  "beat_best_before_batch": 21,
+  "beat_by_rear_wing": {
+   "12": 2,
+   "13": 2,
+   "14": 4,
+   "15": 9,
+   "16": 2,
+   "17": 2
+  },
+  "rear_wing_mean": 14.703125,
+  "rear_wing_ge15_pct": 58.75,
+  "settings_changed": 8.596875,
+  "settings_moved_over_2_clicks_pct": 0.0,
+  "step_pct_of_range_rms": 7.587696011653208
+ },
+ "V4": {
+  "n": 320,
+  "drivable_pct": 33.4375,
+  "beat_best_before_batch": 8,
+  "beat_by_rear_wing": {
+   "12": 2,
+   "13": 3,
+   "14": 3
+  },
+  "rear_wing_mean": 12.375,
+  "rear_wing_ge15_pct": 1.875,
+  "settings_changed": 10.071875,
+  "settings_moved_over_2_clicks_pct": 0.0,
+  "step_pct_of_range_rms": 8.138674238047496
+ },
+ "V4 frozen critic": {
+  "n": 320,
+  "drivable_pct": 24.0625,
+  "beat_best_before_batch": 4,
+  "beat_by_rear_wing": {
+   "12": 3,
+   "13": 1
+  },
+  "rear_wing_mean": 11.6625,
+  "rear_wing_ge15_pct": 0.0,
+  "settings_changed": 10.228125,
+  "settings_moved_over_2_clicks_pct": 0.0,
+  "step_pct_of_range_rms": 8.21782868660546
+ }
+}

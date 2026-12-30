@@ -1,0 +1,85 @@
+{
+  "preset": "ac_sf70h_v3",
+  "base_preset": "ac_sf70h",
+  "description": "Car v3: Assetto Corsa's SF70H as the game steps it, on OCD (dcsrl.car_v3): AC's powertrain (engine, turbo and its controller, MGU-K, clutch, paddle gearbox, autoclutch, auto-blip, diff controller), AC's aero (wing model per step, body attitude measured in the game), AC's tyre (SCTM force through OCD's MF5.2, loaded-radius torque arm, rolling resistance, tyre rate) and Monza's road (grade, bank, vertical curvature from the game's packets); chassis, brakes and setup translation are v2's (rlsetup.ac). Every number here belongs to the CAR; the driver config holds only the driver. See docs/CAR_V3.md.",
+  "envelope": "data/envelopes/ac_sf70h_v3_default.json",
+  "env": {
+    "steer_lock_rad": 0.3141592653589793,
+    "wheel_half_base_m": 1.79,
+    "wheel_half_track_m": 0.8,
+    "wheelbase_m": 3.58,
+    "margin_m": 2.0,
+    "tc_start": 0.069,
+    "tc_span": 0.0394,
+    "demo_throttle_gamma": 5.75,
+    "demo_throttle_boost": 2.116,
+    "demo_brake_cap": 0.65,
+    "brake_grip": [
+      0.56,
+      0.008
+    ]
+  },
+  "provenance": {
+    "steer_lock_rad": "rlsetup.ac CarSpec steer_max_rad 0.31416 (18 deg at the wheels); the same as style-rl's ac_sf70h",
+    "wheel_half_base_m / wheel_half_track_m / wheelbase_m": "replica geometry (wheelbase 3.58 m, tracks 1.66 / 1.55 m), identical in v1 and v2; style-rl's ac_sf70h values",
+    "margin_m": "style-rl's ac_sf70h (the reference line is given by --ref-line anyway)",
+    "tc_start / tc_span": "scripts/measure_v3_driver_numbers.py on car v3 at the default setup (8 Dec; runs/ac/v3_driver_numbers.json): v2's 0.07 / 0.04 x v3's peak-traction slip ratio / v2's at 4 kN rear load (0.1186 / 0.1204)",
+    "demo_throttle_gamma": "replica turbo gamma 5.75 (pedal exponent of the boost target), the same law in v1 and v2",
+    "demo_throttle_boost": "scripts/measure_v3_driver_numbers.py on car v3 at the default setup (8 Dec; runs/ac/v3_driver_numbers.json): v3's full-pedal boost, mean over 7000-11500 rpm in gears 4-8 with the turbo built up = 2.116 (v2: 2.5)",
+    "demo_brake_cap": "scripts/measure_v3_driver_numbers.py on car v3 at the default setup (8 Dec; runs/ac/v3_driver_numbers.json): the grip-limited pedal at 15 m/s = 0.65 (v2: 0.75)",
+    "brake_grip": "scripts/measure_v3_driver_numbers.py on car v3 at the default setup (8 Dec; runs/ac/v3_driver_numbers.json): grip pedal per speed (tools/brake_grip.py's method) fit 0.560 + 0.0080 v (v2: 0.64 + 0.007 v)",
+    "envelope": "scripts/measure_v3_driver_numbers.py on car v3 at the default setup (runs/ac/v3_driver_numbers.json), re-measured 9 Dec after the Monza round (lateral g within 2 %, the rest unchanged): style-rl measure_ocd_envelope.py's quantities, manoeuvres reached in gear",
+    "powertrain_v3": "ambient 12 C = the PC's air temperature from 7 Dec 08:15 (engine and aero air density); start_wheels rolling: AC's teleport zeroes the wheels (the game loses about 1.9 m/s after a teleport at 35 m/s, v3 rolling 0.7); 'zero' (9 Dec, from 15 m/s, with wheel_inertia_aid ac) spins the wheels up like the game, but the harness's gear rule then decides on the first packet with the wheels at 0 and engages 1st at 35 m/s (the game, whose first packet comes after the spin-up, engages 2nd): kept off; paddles rule = dcsrl.ac.runner.OcdGearbox at the control step, the rule the game runs with; aero ac (7 Dec) = AC's wing model every step (dcsrl/car_v3/ac_aero.py), applied as OCD's external force and torque, OCD's own aero zeroed; 'ocd' = the v2 fit; tyre ac (8 Dec) = AC's loaded-radius torque arm and rolling resistance (dcsrl/car_v3/ac_tyre.py) through OCD's torques and inertias scaled by dynamic / loaded radius, OCD's c_rr zeroed; tyre_pressure_psi 25.64 = the game's hot pressure at every start of requests 001 / 002 (cold 17 psi, blankets), held constant (OCD has no tyre pressure); with tyre ac OCD's tyre spring is AC's tyre rate RATE + (p - PRESSURE_STATIC) x PRESSURE_SPRING_GAIN (request 003); tyre_force ac (8 Dec) = AC's SCTM tyre force through OCD's MF5.2: shape fitted to AC's equations (scripts/fit_ac_tyre_mf.py -> configs/car_v3_tyre_mf.json), peak friction / stiffness / speed sensitivity / braking boost set live per wheel from AC's formulas (dcsrl/car_v3/ac_tyre_force.py); 'ocd' = v2's MF fit; road (8 Dec) = Monza's grade, bank and vertical curvature from the game's packets (scripts/build_road_v3.py -> configs/road_monza_v3.npz) as forces at the CG (dcsrl/car_v3/road.py); a list with one file per track (9 Dec), picked at each start by the start position and heading (dcsrl/car_v3/road.py pick), a start on a track without a file is refused; null = flat; aero_attitude_offset_rad / aero_cog_offset_m (8 Dec) = AC's body attitude and CG height at rest against v2's geometry, measured in the game (request 004 rideHeight at AC's pickup points vs v3's pose: -14.09 mrad, -0.93 mm, 1.9 mm rms over 3 setups x 38 bands); tyre_force_exact (9 Dec) = every step, per wheel, MF's force scaled to AC's own SCTM force at that wheel's slips (dcsrl/car_v3/ac_tyre_force.py exact_ratios; MF alone had 3.3-3.6 % more locked-wheel force, the +4 % braking): exact for |slip angle| <= 0.15 rad, |slip ratio| <= 0.25 and straight lock, within 1.3 / 2.5 % of the peak force beyond; wheel_inertia_aid ac (9 Dec) = OCD's low-speed wheel-inertia aid (15 I_wheel_rear below 20 rad/s mean wheel speed) cancelled through the inertias handed to OCD from 15 m/s car speed (kept below 10 m/s): AC has none, and with it locking wheels at speed slowed down (dcsrl/car_v3/backend.py cancel_aid); road_barcelona_v3.npz (9 Dec) = request 006's survey laps and probe runs at ks_barcelona layout_gp (scripts/build_road_v3.py); roll_centres_m [0.171, 0.119] (9 Dec) = AC's front / rear roll centre heights from the wishbone hard points (data/ac/replica_f1modell_v2.json's report; OCD has one, the mean 0.145): the extra lateral load transfer of AC's two roll centres is put in each step as a road-height warp under the wheels (dcsrl/car_v3/backend.py roll_centre_warp), the setup's springs and bars untouched (Monza Parabolica / Lesmo 1: front share game 0.647-0.649, v3 0.635-0.641, before 0.567-0.572). An anti-roll-bar version was dropped: stiff-front setups (dcsrl_05) needed infeasible bars; OCD has one, the mean 0.145): OCD's anti-roll bars are set so that each axle's steady-state lateral load transfer is the one with AC's two roll centres, total roll stiffness kept (dcsrl/car_v3/backend.py roll_centre_bars; request 007: front share game 0.62, v3 0.57 before); steering (9 Dec) = the game's steering chain: no lag and no rate limit found (request 003's Attacker laps, commanded angle rates up to 5.75 rad/s: the game's road-wheel angle rebuilt from its slip angles, local velocity and yaw rate fits the commanded angle with no lag / no limit at 0.245 deg rms, OCD's PT1 60 ms + 1.5 rad/s at 0.475; request 007's replays: no lag at 0.151 deg rms), so OCD's actuator is set to one 2 ms step and 100 rad/s; lock 0.2993 rad (the game's steering calibration saturates there at command 0.5 and 1.0); gain 1 (the calibration's: the rebuilt angle gives 0.976 x the command on request 007's small angles and 1.04 on request 003's laps, within the rebuild's uncertainty); the env's steer_lock_rad (action scale) is unchanged; camber (9 Dec) = AC's camber in the tyre force (SCTM::solve, rustyAC sctm.rs: CAMBER_GAIN thrust as slip angle, DCAMBER_0/1 on the lateral peak), each wheel's camber modelled from the game's CamberRad in requests 006 / 007 (default setup, ~12500 packets, pooled per axle; front R2 0.14, rear 0.35, the rest road-normal noise) against AC's suspension travel (t0 + scale x OCD's compression beyond static; t0 and scale from the straight-line travel / compression per v^2: AC 10.88 + 0.002889 v^2 / 11.47 + 0.004479 v^2 mm, OCD 0.003283 / 0.004014 v^2 mm), the travel difference across the axle and (front) the road-wheel angle; plus the setup's camber_out. With the game's camber AC's lateral force at the same slips is 3-4 % lower on both axles (requests 007 replays); the model's camber gives the same; lsd_lock (9 Dec) = AC's differential holds the rear wheels together up to its lock torque; OCD's LSD gives tanh(omega_diff) x its cap, almost open near equal wheel speeds. On request 003's Attacker laps the game's rear wheels stay within 0.15-0.23 rad/s of each other on the Rettifilo exit under power (slip 0.17-0.24): locked; v3 regained traction there and the car drove out (game: power-oversteer slide in about half the passes). OCD's cap is divided each step by tanh(max(|omega_diff|, eps)), eps = cap DT / (lambda_h I_wheel) (the stiffest lock OCD's 2 ms integrator takes), at least eps_min (dcsrl/car_v3/backend.py _v3_set_lsd)"
+  },
+  "fixed_per_search": "The driver's knowledge of the car (envelope, brake_grip, scripted-driver numbers) is measured once at the AC default setup and kept for every setup the agent tries, as a real driver's habits do not change with a setup.",
+  "powertrain_v3": {
+    "ambient_c": 12.0,
+    "start_wheels": "rolling",
+    "paddles": "rule",
+    "aero": "ac",
+    "tyre": "ac",
+    "tyre_pressure_psi": 25.64,
+    "tyre_force": "ac",
+    "tyre_force_mf": "configs/car_v3_tyre_mf.json",
+    "road": [
+      "configs/road_monza_v3.npz",
+      "configs/road_barcelona_v3.npz"
+    ],
+    "aero_attitude_offset_rad": -0.01409,
+    "aero_cog_offset_m": -0.00093,
+    "tyre_force_exact": true,
+    "wheel_inertia_aid": "ac",
+    "roll_centres_m": [
+      0.171,
+      0.119
+    ],
+    "steering": {
+      "gain": 1.0,
+      "lock_rad": 0.2993,
+      "T_PT1_s": 0.002,
+      "rate_max_radps": 100.0
+    },
+    "camber": {
+      "front": {
+        "c0_deg": 0.40528,
+        "travel_deg_per_mm": -0.01418,
+        "dtravel_deg_per_mm": 0.05693,
+        "steer_deg_per_deg": 0.07075,
+        "t0_mm": 10.88,
+        "scale": 0.88
+      },
+      "rear": {
+        "c0_deg": 0.0484,
+        "travel_deg_per_mm": -0.03535,
+        "dtravel_deg_per_mm": 0.04448,
+        "steer_deg_per_deg": 0.0,
+        "t0_mm": 11.47,
+        "scale": 1.116
+      }
+    },
+    "lsd_lock": {
+      "eps_min_radps": 0.02,
+      "lambda_h": 1.5
+    }
+  }
+}

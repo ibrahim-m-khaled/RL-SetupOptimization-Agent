@@ -1,0 +1,223 @@
+{
+ "dcsrl_272_real_a_v3_h2h_winRL_f023384f": {
+  "clean": 8,
+  "failed": 0,
+  "lost": 1,
+  "gain": 0.48955423761859507,
+  "drivable": true,
+  "reward": 0.48955423761859507,
+  "n_starts": 9,
+  "std_failed": false,
+  "other_failed": 0,
+  "lost_starts": [
+   "standard"
+  ],
+  "reps": 1,
+  "failed_starts": {},
+  "arm": "R",
+  "pick": "R13",
+  "digest": "f023384fe2e8c239",
+  "starts": {
+   "standard": [
+    "lost",
+    null,
+    "fault",
+    true
+   ],
+   "alt0": [
+    "clean",
+    87.91167959224694,
+    "lap_complete",
+    false
+   ],
+   "alt1": [
+    "clean",
+    88.1207860606637,
+    "lap_complete",
+    false
+   ],
+   "alt2": [
+    "clean",
+    88.39652907604582,
+    "lap_complete",
+    false
+   ],
+   "alt3": [
+    "clean",
+    87.88482204542487,
+    "lap_complete",
+    false
+   ],
+   "alt4": [
+    "clean",
+    87.90202651987734,
+    "lap_complete",
+    false
+   ],
+   "alt5": [
+    "clean",
+    87.89709001569805,
+    "lap_complete",
+    false
+   ],
+   "alt6": [
+    "clean",
+    88.25874008150701,
+    "lap_complete",
+    false
+   ],
+   "alt7": [
+    "clean",
+    87.84863652281632,
+    "lap_complete",
+    false
+   ]
+  }
+ },
+ "dcsrl_271_real_a_v3_h2h_default": {
+  "clean": 9,
+  "failed": 0,
+  "lost": 0,
+  "gain": -0.06298423767508786,
+  "drivable": true,
+  "reward": -0.06298423767508786,
+  "n_starts": 9,
+  "std_failed": false,
+  "other_failed": 0,
+  "lost_starts": [],
+  "reps": 1,
+  "failed_starts": {},
+  "arm": "default",
+  "pick": "default",
+  "digest": "f0e223960edf6e3a",
+  "starts": {
+   "standard": [
+    "clean",
+    88.67475259281066,
+    "lap_complete",
+    false
+   ],
+   "alt0": [
+    "clean",
+    88.22487749482511,
+    "lap_complete",
+    false
+   ],
+   "alt1": [
+    "clean",
+    88.54239498769488,
+    "lap_complete",
+    true
+   ],
+   "alt2": [
+    "clean",
+    88.62856298939565,
+    "lap_complete",
+    true
+   ],
+   "alt3": [
+    "clean",
+    88.92792407252713,
+    "lap_complete",
+    true
+   ],
+   "alt4": [
+    "clean",
+    88.68593046052466,
+    "lap_complete",
+    false
+   ],
+   "alt5": [
+    "clean",
+    88.5708281753742,
+    "lap_complete",
+    false
+   ],
+   "alt6": [
+    "clean",
+    88.46115731276063,
+    "lap_complete",
+    false
+   ],
+   "alt7": [
+    "clean",
+    88.26486233250743,
+    "lap_complete",
+    true
+   ]
+  }
+ },
+ "dcsrl_273_real_a_v3_h2h_winTT_d5216977": {
+  "clean": 9,
+  "failed": 0,
+  "lost": 0,
+  "gain": 0.3985107770335803,
+  "drivable": true,
+  "reward": 0.3985107770335803,
+  "n_starts": 9,
+  "std_failed": false,
+  "other_failed": 0,
+  "lost_starts": [],
+  "reps": 1,
+  "failed_starts": {},
+  "arm": "B",
+  "pick": "B11",
+  "digest": "d52169778ae053fd",
+  "starts": {
+   "standard": [
+    "clean",
+    88.0341592452257,
+    "lap_complete",
+    true
+   ],
+   "alt0": [
+    "clean",
+    88.03642705478052,
+    "lap_complete",
+    false
+   ],
+   "alt1": [
+    "clean",
+    88.00145445584386,
+    "lap_complete",
+    true
+   ],
+   "alt2": [
+    "clean",
+    88.01594807083364,
+    "lap_complete",
+    false
+   ],
+   "alt3": [
+    "clean",
+    87.92567467084285,
+    "lap_complete",
+    false
+   ],
+   "alt4": [
+    "clean",
+    88.11067181378166,
+    "lap_complete",
+    false
+   ],
+   "alt5": [
+    "clean",
+    88.07512718809521,
+    "lap_complete",
+    true
+   ],
+   "alt6": [
+    "clean",
+    88.34447003195545,
+    "lap_complete",
+    true
+   ],
+   "alt7": [
+    "clean",
+    88.28390275468345,
+    "lap_complete",
+    false
+   ]
+  }
+ }
+}

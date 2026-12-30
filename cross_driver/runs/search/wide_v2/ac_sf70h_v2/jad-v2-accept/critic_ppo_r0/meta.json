@@ -1,0 +1,26 @@
+{
+ "variant": "critic_ppo",
+ "driver": "wide_v2",
+ "base": "/Users/ibrahimkhaled/Documents/driver-conditioned-setup-rl/external/style-rl/agents/wide_monza_v2/wide_v2_225k.zip",
+ "driver_identity": {
+  "driver": "wide_v2",
+  "driver_config_sha256": "a36a894236fe632cabdc0d3803f779ede3fe5c7bb731b3cc2e99ac5b082863d1",
+  "base_sha256": "83c21f7269fc3882af2458ff57d66f5638600d537ffb2ba61d369a13f3ec5456",
+  "car": "ac_sf70h_v2",
+  "car_config_sha256": "ac43a926fcaf6c1305000f9ab7b5017296915b8b9ef79d117e04255ae19b2c06"
+ },
+ "device": "cpu",
+ "critic": {
+  "trained_on": [
+   "attacker_v2",
+   "real_a_v2"
+  ],
+  "data_hash": "dc755ff01767a4b7",
+  "n_setups": {
+   "attacker_v2": 1787,
+   "real_a_v2": 1712
+  },
+  "inputs": "knobs only",
+  "fixed_during_search": true
+ }
+}

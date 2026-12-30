@@ -1,0 +1,395 @@
+{
+ "evaluations": 8,
+ "RL (V4)": {
+  "1_best": {
+   "improvement": 0.521,
+   "pick": "R1",
+   "gain": {
+    "mean": 0.521,
+    "half95": 0.058,
+    "n": 6
+   },
+   "default_kept": false
+  },
+  "2_batches": {
+   "1": {
+    "mean_reward": 0.252,
+    "mean_gain_drivable": 0.252,
+    "drivable": 8,
+    "of": 8,
+    "clean": 55,
+    "valid": 58,
+    "lost_for_technical_reasons": 14,
+    "repeats": 2,
+    "faster_than_default": 7
+   },
+   "all": {
+    "mean_reward": 0.252,
+    "drivable": 8,
+    "of": 8
+   }
+  },
+  "5_spread": {
+   "1": {
+    "simulator_knobs": {
+     "pairwise": 0.711,
+     "to_incumbent": 0.938,
+     "knobs_changed": 11.5,
+     "clicks_per_changed_knob": 1.587
+    },
+    "ac_knobs": {
+     "pairwise": 0.704,
+     "to_incumbent": 0.817,
+     "knobs_changed": 9.125,
+     "clicks_per_changed_knob": 1.23
+    },
+    "incumbent": "default"
+   }
+  },
+  "6_predicted": {
+   "1": {
+    "n": 8,
+    "rank_correlation": 0.595,
+    "mean_predicted": 0.317,
+    "mean_actual": 0.252,
+    "mean_abs_error": 0.18,
+    "mean_predicted_validity": 0.948
+   }
+  },
+  "7_time": {
+   "planning_s": {
+    "1": 35.7
+   },
+   "driving": {
+    "drives": 8,
+    "minutes": 324.2,
+    "repeat_drives": 2,
+    "repeat_minutes": 57.1
+   }
+  },
+  "failed_starts": {
+   "R1": {
+    "alt2": "off_track"
+   },
+   "R4": {
+    "alt7": "off_track"
+   },
+   "R5": {
+    "alt7": "off_track"
+   }
+  },
+  "lost_starts": {
+   "R1": [
+    "standard",
+    "alt3"
+   ],
+   "R2": [
+    "standard",
+    "alt2"
+   ],
+   "R3": [
+    "standard",
+    "alt6"
+   ],
+   "R4": [
+    "standard",
+    "alt1",
+    "alt3",
+    "alt5"
+   ],
+   "R6": [
+    "standard"
+   ],
+   "R7": [
+    "standard",
+    "alt1",
+    "alt6"
+   ]
+  },
+  "picks": {
+   "R1": {
+    "ac": "aac7ce79f1c1c010",
+    "gain": 0.521,
+    "drivable": true,
+    "clean": 6,
+    "failed": 1,
+    "lost": 2,
+    "reps": 2,
+    "predicted": 0.392
+   },
+   "R2": {
+    "ac": "469101f5f7dfc678",
+    "gain": 0.188,
+    "drivable": true,
+    "clean": 7,
+    "failed": 0,
+    "lost": 2,
+    "reps": 0,
+    "predicted": 0.325
+   },
+   "R3": {
+    "ac": "3ab5749ed5db21e1",
+    "gain": 0.401,
+    "drivable": true,
+    "clean": 7,
+    "failed": 0,
+    "lost": 2,
+    "reps": 0,
+    "predicted": 0.354
+   },
+   "R4": {
+    "ac": "51df58a20af2be6d",
+    "gain": 0.08,
+    "drivable": true,
+    "clean": 4,
+    "failed": 1,
+    "lost": 4,
+    "reps": 0,
+    "predicted": 0.279
+   },
+   "R5": {
+    "ac": "2d52e55a69b6c391",
+    "gain": -0.117,
+    "drivable": true,
+    "clean": 8,
+    "failed": 1,
+    "lost": 0,
+    "reps": 0,
+    "predicted": 0.298
+   },
+   "R6": {
+    "ac": "afafce235ddd3040",
+    "gain": 0.506,
+    "drivable": true,
+    "clean": 8,
+    "failed": 0,
+    "lost": 1,
+    "reps": 0,
+    "predicted": 0.294
+   },
+   "R7": {
+    "ac": "3459b580a57da699",
+    "gain": 0.386,
+    "drivable": true,
+    "clean": 6,
+    "failed": 0,
+    "lost": 3,
+    "reps": 0,
+    "predicted": 0.312
+   },
+   "R8": {
+    "ac": "7838c1cc06667039",
+    "gain": 0.053,
+    "drivable": true,
+    "clean": 9,
+    "failed": 0,
+    "lost": 0,
+    "reps": 0,
+    "predicted": 0.281
+   }
+  },
+  "replaced_same_ac_setup": 0
+ },
+ "TuRBO-T": {
+  "1_best": {
+   "improvement": 0.153,
+   "pick": "B5",
+   "gain": {
+    "mean": 0.153,
+    "half95": 0.235,
+    "n": 5
+   },
+   "default_kept": false
+  },
+  "2_batches": {
+   "1": {
+    "mean_reward": -0.05,
+    "mean_gain_drivable": -0.05,
+    "drivable": 8,
+    "of": 8,
+    "clean": 49,
+    "valid": 52,
+    "lost_for_technical_reasons": 20,
+    "repeats": 0,
+    "faster_than_default": 3
+   },
+   "all": {
+    "mean_reward": -0.05,
+    "drivable": 8,
+    "of": 8
+   }
+  },
+  "5_spread": {
+   "1": {
+    "simulator_knobs": {
+     "pairwise": 0.781,
+     "to_incumbent": 0.646,
+     "knobs_changed": 8.625,
+     "clicks_per_changed_knob": 4.544
+    },
+    "ac_knobs": {
+     "pairwise": 0.71,
+     "to_incumbent": 0.592,
+     "knobs_changed": 7.5,
+     "clicks_per_changed_knob": 4.437
+    },
+    "incumbent": "default"
+   }
+  },
+  "6_predicted": {
+   "1": {
+    "n": 8,
+    "rank_correlation": 0.0,
+    "mean_predicted": 0.155,
+    "mean_actual": -0.05,
+    "mean_abs_error": 0.212
+   }
+  },
+  "7_time": {
+   "planning_s": {
+    "1": 318.5
+   },
+   "driving": {
+    "drives": 8,
+    "minutes": 335.1,
+    "repeat_drives": 0,
+    "repeat_minutes": 0.0
+   }
+  },
+  "failed_starts": {
+   "B1": {
+    "alt7": "off_track"
+   },
+   "B3": {
+    "alt7": "off_track"
+   },
+   "B6": {
+    "alt7": "off_track"
+   }
+  },
+  "lost_starts": {
+   "B1": [
+    "alt3"
+   ],
+   "B2": [
+    "standard",
+    "alt0",
+    "alt1",
+    "alt3"
+   ],
+   "B3": [
+    "alt2",
+    "alt4",
+    "alt6"
+   ],
+   "B4": [
+    "standard",
+    "alt4"
+   ],
+   "B5": [
+    "alt0",
+    "alt2",
+    "alt6",
+    "alt7"
+   ],
+   "B7": [
+    "standard",
+    "alt0",
+    "alt3",
+    "alt7"
+   ],
+   "B8": [
+    "standard",
+    "alt5"
+   ]
+  },
+  "picks": {
+   "B1": {
+    "ac": "54ad595e350d7907",
+    "gain": -0.057,
+    "drivable": true,
+    "clean": 7,
+    "failed": 1,
+    "lost": 1,
+    "reps": 0,
+    "predicted": 0.173
+   },
+   "B2": {
+    "ac": "06b85164809e4067",
+    "gain": -0.077,
+    "drivable": true,
+    "clean": 5,
+    "failed": 0,
+    "lost": 4,
+    "reps": 0,
+    "predicted": 0.206
+   },
+   "B3": {
+    "ac": "ca0236ccc765a30f",
+    "gain": -0.241,
+    "drivable": true,
+    "clean": 5,
+    "failed": 1,
+    "lost": 3,
+    "reps": 0,
+    "predicted": 0.129
+   },
+   "B4": {
+    "ac": "eadff4c8b40dd929",
+    "gain": 0.075,
+    "drivable": true,
+    "clean": 7,
+    "failed": 0,
+    "lost": 2,
+    "reps": 0,
+    "predicted": 0.146
+   },
+   "B5": {
+    "ac": "d5f9690314f22485",
+    "gain": 0.153,
+    "drivable": true,
+    "clean": 5,
+    "failed": 0,
+    "lost": 4,
+    "reps": 0,
+    "predicted": 0.125
+   },
+   "B6": {
+    "ac": "aa78b48f84f19853",
+    "gain": -0.107,
+    "drivable": true,
+    "clean": 8,
+    "failed": 1,
+    "lost": 0,
+    "reps": 0,
+    "predicted": 0.152
+   },
+   "B7": {
+    "ac": "366d5ea9a6d85c35",
+    "gain": -0.215,
+    "drivable": true,
+    "clean": 5,
+    "failed": 0,
+    "lost": 4,
+    "reps": 0,
+    "predicted": 0.143
+   },
+   "B8": {
+    "ac": "3f226b8ec10bb657",
+    "gain": 0.069,
+    "drivable": true,
+    "clean": 7,
+    "failed": 0,
+    "lost": 2,
+    "reps": 0,
+    "predicted": 0.163
+   }
+  },
+  "replaced_same_ac_setup": 0
+ },
+ "between": {
+  "best_RL_minus_TuRBO_T": 0.368,
+  "mean_reward_RL_minus_TuRBO_T": 0.302,
+  "same_ac_setup_in_both": 0
+ }
+}
